@@ -19,8 +19,8 @@
           "url": "https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/accelerated-domains.china.conf"
         },
         {
-          "kind": "yixuan",
-          "url": "https://raw.githubusercontent.com/YiXuanZX/rules/main/ruleset/cn.txt"
+          "kind": "surge",
+          "url": "https://raw.githubusercontent.com/YiXuanZX/rules/main/cn.txt"
         }
       ],
       "custom": {}

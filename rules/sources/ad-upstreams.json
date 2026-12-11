@@ -23,9 +23,9 @@
       ],
       "subtractSources": [],
       "counts": {
-        "ads-cn": 246581,
-        "ads-global": 297920,
-        "mihomo-category-ads-all": 911,
+        "ads-cn": 247014,
+        "ads-global": 298704,
+        "mihomo-category-ads-all": 917,
         "wuming-adguard-lite": 239375,
         "wuming-hosts": 112859,
         "monitoring-block": 156,
@@ -33,7 +33,7 @@
         "httpdns-cn@ads": 50,
         "exclude:wuming-whitelist": 128,
         "excluded": 162,
-        "merged": 454479
+        "merged": 455407
       }
     },
     "lite": {
@@ -54,14 +54,14 @@
       ],
       "subtractSources": [],
       "counts": {
-        "ads-cn": 246581,
+        "ads-cn": 247014,
         "wuming-adguard-lite": 239375,
         "wuming-hosts": 112859,
         "pcdn": 33,
         "httpdns-cn@ads": 50,
         "exclude:wuming-whitelist": 128,
         "excluded": 162,
-        "merged": 249401
+        "merged": 249923
       }
     },
     "global": {
@@ -85,16 +85,16 @@
         "httpdns-cn@ads"
       ],
       "counts": {
-        "ads-global": 297920,
-        "mihomo-category-ads-all": 911,
+        "ads-global": 298704,
+        "mihomo-category-ads-all": 917,
         "exclude:wuming-whitelist": 128,
-        "subtract:ads-cn": 246581,
+        "subtract:ads-cn": 247014,
         "subtract:wuming-adguard-lite": 239375,
         "subtract:wuming-hosts": 112859,
         "subtract:pcdn": 33,
         "subtract:httpdns-cn@ads": 50,
-        "excluded": 249563,
-        "merged": 205061
+        "excluded": 250085,
+        "merged": 205467
       }
     }
   },
@@ -377,9 +377,9 @@
     "global": "global.mrs subtracts lite source domains to avoid China/PCDN overlap."
   },
   "domainCounts": {
-    "ads-cn": 246581,
-    "ads-global": 297920,
-    "mihomo-category-ads-all": 911,
+    "ads-cn": 247014,
+    "ads-global": 298704,
+    "mihomo-category-ads-all": 917,
     "wuming-adguard-lite": 239375,
     "wuming-hosts": 112859,
     "monitoring-block": 156,
@@ -387,7 +387,7 @@
     "httpdns-cn@ads": 50,
     "exclude:wuming-whitelist": 128,
     "excluded": 162,
-    "merged": 454479
+    "merged": 455407
   },
   "ipCounts": {
     "monitoring-block-ip": 2,

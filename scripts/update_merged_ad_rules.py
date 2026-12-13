@@ -24,6 +24,7 @@ IP_OUTPUT = BUILD_DIR / "ad-ipcidr.txt"
 
 FULL_MRS = ROOT / "full.mrs"
 LITE_MRS = ROOT / "lite.mrs"
+LITE_EXTRA_MRS = ROOT / "lite-extra.mrs"
 GLOBAL_MRS = ROOT / "global.mrs"
 LEGACY_DOMAIN_MRS = ROOT / "ad-domain.mrs"
 IP_MRS = ROOT / "ad-ip.mrs"
@@ -356,6 +357,39 @@ PCDN_SOURCE = Source(
         ),
     ),
 )
+LITE_EXTRA_LIST = "rules/sources/lite-extra-curated.txt"
+LITE_EXTRA_LIST_URL = f"{SELFUSE_RAW}/{LITE_EXTRA_LIST}"
+LITE_EXTRA_CURATED_SOURCE = Source(
+    name="lite-extra-curated",
+    behavior="domain",
+    kind="domain-suffix",
+    region="china",
+    path=ROOT / LITE_EXTRA_LIST,
+    url=LITE_EXTRA_LIST_URL,
+    repository="omaler886/selfuse",
+    branch="main",
+    source_path=LITE_EXTRA_LIST,
+)
+LITE_EXTRA_SOURCE = Source(
+    name="lite-extra",
+    behavior="domain",
+    kind="mrs",
+    region="china",
+    path=LITE_EXTRA_MRS,
+    url=f"{SELFUSE_RAW}/lite-extra.mrs",
+    repository="omaler886/selfuse",
+    branch="main",
+    source_path="lite-extra.mrs",
+    upstreams=(
+        Upstream(
+            name=LITE_EXTRA_CURATED_SOURCE.name,
+            url=LITE_EXTRA_LIST_URL,
+            repository=LITE_EXTRA_CURATED_SOURCE.repository,
+            branch=LITE_EXTRA_CURATED_SOURCE.branch,
+            path=LITE_EXTRA_LIST,
+        ),
+    ),
+)
 HTTPDNS_SOURCE = Source(
     name="httpdns-cn@ads",
     behavior="domain",
@@ -423,13 +457,15 @@ FULL_SOURCES = (
     PCDN_SOURCE,
     HTTPDNS_SOURCE,
 )
-LITE_SOURCES = (
+LITE_BASE_SOURCES = (
     ADS_CN_SOURCE,
     WUMING_LITE_SOURCE,
     WUMING_HOSTS_SOURCE,
     PCDN_SOURCE,
     HTTPDNS_SOURCE,
 )
+# Only the shared China/PCDN inputs participate in global subtraction.
+LITE_SOURCES = (*LITE_BASE_SOURCES, LITE_EXTRA_SOURCE)
 GLOBAL_SOURCES = (
     ADS_GLOBAL_SOURCE,
     MIHOMO_ADS_ALL_SOURCE,
@@ -447,6 +483,8 @@ ALL_SOURCES = (
     HTTPDNS_SOURCE,
     WUMING_WHITELIST_SOURCE,
     MONITORING_IP_SOURCE,
+    LITE_EXTRA_CURATED_SOURCE,
+    LITE_EXTRA_SOURCE,
 )
 
 DOMAIN_TARGETS = (
@@ -461,9 +499,20 @@ DOMAIN_TARGETS = (
         srs_output=FULL_SRS,
         mrs_aliases=(LEGACY_DOMAIN_MRS,),
     ),
+    # Compile this upstream before lite reads its MRS in the same run.
+    DomainTarget(
+        name="lite-extra",
+        description="Curated domain suffixes for lite.",
+        sources=(LITE_EXTRA_CURATED_SOURCE,),
+        excludes=(),
+        subtract_sources=(),
+        text_output=BUILD_DIR / "lite-extra.txt",
+        mrs_output=LITE_EXTRA_MRS,
+        srs_output=SING_BOX_RULE_SET_DIR / "lite-extra.srs",
+    ),
     DomainTarget(
         name="lite",
-        description="China ad-blocking domains plus PCDN domains only.",
+        description="China ad-blocking domains, PCDN, HTTPDNS ads and curated lite-extra suffixes.",
         sources=LITE_SOURCES,
         excludes=DOMAIN_EXCLUDES,
         subtract_sources=(),
@@ -476,7 +525,7 @@ DOMAIN_TARGETS = (
         description="Non-China ad domains from global sources; China and PCDN sources are subtracted.",
         sources=GLOBAL_SOURCES,
         excludes=DOMAIN_EXCLUDES,
-        subtract_sources=LITE_SOURCES,
+        subtract_sources=LITE_BASE_SOURCES,
         text_output=GLOBAL_OUTPUT,
         mrs_output=GLOBAL_MRS,
         srs_output=GLOBAL_SRS,
@@ -793,6 +842,7 @@ def read_text_rules(path: Path, kind: str) -> set[str]:
     """
 
     normalizers = {
+        "domain-suffix": normalize_domain,
         "adguard-block": normalize_adguard_block_domain,
         "adguard-allow": normalize_adguard_allow_domain,
         "hosts-block": normalize_hosts_domain,
@@ -1121,7 +1171,7 @@ def write_manifest(domain_counts: dict[str, dict[str, int]], ip_counts: dict[str
         "sourceCatalog": [format_source(source) for source in ALL_SOURCES],
         "sourceNotes": {
             "wuming155": "Upstream README states no redistribution; verify permission before public publishing.",
-            "global": "global.mrs subtracts lite source domains to avoid China/PCDN overlap.",
+            "global": "global.mrs subtracts the base China/PCDN sources shared with lite.",
         },
         "domainCounts": domain_counts["full"],
         "ipCounts": ip_counts,
@@ -1131,7 +1181,7 @@ def write_manifest(domain_counts: dict[str, dict[str, int]], ip_counts: dict[str
 
 
 def main() -> int:
-    """Purpose: update full, lite, global MRS/SRS outputs and IP MRS output.
+    """Purpose: update all domain MRS/SRS outputs and the IP MRS output.
 
     Args:
         None.

@@ -65,9 +65,11 @@ jobs:
             ads-global.mrs
             pcdn.mrs
             full.mrs
+            lite-extra.mrs
             lite.mrs
             global.mrs
             sing-box/rule-set/full.srs
+            sing-box/rule-set/lite-extra.srs
             sing-box/rule-set/lite.srs
             sing-box/rule-set/global.srs
             ad-domain.mrs

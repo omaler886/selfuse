@@ -36,8 +36,25 @@
         "merged": 453231
       }
     },
+    "lite-extra": {
+      "description": "Curated domain suffixes for lite.",
+      "mrs": "lite-extra.mrs",
+      "srs": "sing-box/rule-set/lite-extra.srs",
+      "rawSrsUrl": "https://raw.githubusercontent.com/omaler886/selfuse/main/sing-box/rule-set/lite-extra.srs",
+      "mrsAliases": [],
+      "sources": [
+        "lite-extra-curated"
+      ],
+      "excludes": [],
+      "subtractSources": [],
+      "counts": {
+        "lite-extra-curated": 10,
+        "excluded": 37,
+        "merged": 10
+      }
+    },
     "lite": {
-      "description": "China ad-blocking domains plus PCDN domains only.",
+      "description": "China ad-blocking domains, PCDN, HTTPDNS ads and curated lite-extra suffixes.",
       "mrs": "lite.mrs",
       "srs": "sing-box/rule-set/lite.srs",
       "rawSrsUrl": "https://raw.githubusercontent.com/omaler886/selfuse/main/sing-box/rule-set/lite.srs",
@@ -47,7 +64,8 @@
         "wuming-adguard-lite",
         "wuming-hosts",
         "pcdn",
-        "httpdns-cn@ads"
+        "httpdns-cn@ads",
+        "lite-extra"
       ],
       "excludes": [
         "wuming-whitelist"
@@ -59,9 +77,10 @@
         "wuming-hosts": 113934,
         "pcdn": 33,
         "httpdns-cn@ads": 50,
+        "lite-extra": 10,
         "exclude:wuming-whitelist": 128,
         "excluded": 162,
-        "merged": 250485
+        "merged": 250493
       }
     },
     "global": {
@@ -370,11 +389,46 @@
           "note": null
         }
       ]
+    },
+    {
+      "name": "lite-extra-curated",
+      "behavior": "domain",
+      "kind": "domain-suffix",
+      "region": "china",
+      "repository": "omaler886/selfuse",
+      "branch": "main",
+      "path": "rules/sources/lite-extra-curated.txt",
+      "localPath": "rules/sources/lite-extra-curated.txt",
+      "rawUrl": "https://raw.githubusercontent.com/omaler886/selfuse/main/rules/sources/lite-extra-curated.txt",
+      "note": null,
+      "upstreams": []
+    },
+    {
+      "name": "lite-extra",
+      "behavior": "domain",
+      "kind": "mrs",
+      "region": "china",
+      "repository": "omaler886/selfuse",
+      "branch": "main",
+      "path": "lite-extra.mrs",
+      "localPath": "lite-extra.mrs",
+      "rawUrl": "https://raw.githubusercontent.com/omaler886/selfuse/main/lite-extra.mrs",
+      "note": null,
+      "upstreams": [
+        {
+          "name": "lite-extra-curated",
+          "repository": "omaler886/selfuse",
+          "branch": "main",
+          "path": "rules/sources/lite-extra-curated.txt",
+          "rawUrl": "https://raw.githubusercontent.com/omaler886/selfuse/main/rules/sources/lite-extra-curated.txt",
+          "note": null
+        }
+      ]
     }
   ],
   "sourceNotes": {
     "wuming155": "Upstream README states no redistribution; verify permission before public publishing.",
-    "global": "global.mrs subtracts lite source domains to avoid China/PCDN overlap."
+    "global": "global.mrs subtracts the base China/PCDN sources shared with lite."
   },
   "domainCounts": {
     "ads-cn": 247665,

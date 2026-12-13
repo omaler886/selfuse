@@ -67,6 +67,33 @@ class WumingSourceTests(unittest.TestCase):
                     self.assertEqual(rules.read_text_rules(source_path, kind), {"ads.example"})
 
 
+class LiteExtraTests(unittest.TestCase):
+    def test_lite_extra_build_order_and_scope(self) -> None:
+        """Check lite reads the freshly compiled MRS and global subtracts only base sources."""
+        targets = {target.name: target for target in rules.DOMAIN_TARGETS}
+        self.assertIn("lite-extra", list(targets))
+        extra = targets["lite-extra"]
+        lite = targets["lite"]
+        self.assertLess(rules.DOMAIN_TARGETS.index(extra), rules.DOMAIN_TARGETS.index(lite))
+        sources = {source.name: source for source in lite.sources}
+        self.assertEqual(sources["lite-extra"].path, extra.mrs_output)
+        self.assertEqual(sources["lite-extra"].kind, "mrs")
+        self.assertNotIn(sources["lite-extra"], targets["full"].sources)
+        self.assertNotIn(sources["lite-extra"], targets["global"].subtract_sources)
+
+    def test_curated_suffixes_survive_parsing(self) -> None:
+        """Catch unsupported edits that would silently drop a curated suffix."""
+        target = next(item for item in rules.DOMAIN_TARGETS if item.name == "lite-extra")
+        (source,) = target.sources
+        path = rules.ROOT / rules.LITE_EXTRA_LIST
+        self.assertEqual(source.path, path)
+        lines = path.read_text(encoding="utf-8").splitlines()
+        expected = {line.strip() for line in lines if line.strip() and not line.startswith("#")}
+        self.assertTrue(expected)
+        self.assertEqual(rules.read_source_rules("", source, {}), expected)
+        self.assertTrue(expected.isdisjoint(rules.PUBLIC_SERVICE_EXCLUDES | rules.BUSINESS_DOMAIN_EXCLUDES))
+
+
 class DownloadTests(unittest.TestCase):
     def setUp(self) -> None:
         """Create an isolated cache and disable retry delays for each test."""

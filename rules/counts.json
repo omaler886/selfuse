@@ -1,5 +1,5 @@
 {
- "cn": 130060,
+ "cn": 130062,
  "cn_ip": 22220,
  "jp_domain": 214,
  "private": 129,
@@ -10,8 +10,8 @@
  "microsoft-cn": 189,
  "trackerslist": 124,
  "ntp": 112,
- "ai": 247,
- "proxy": 30145,
+ "ai": 255,
+ "proxy": 30158,
  "proxy-lite": 25872,
  "google": 849,
  "google_ip": 6663,

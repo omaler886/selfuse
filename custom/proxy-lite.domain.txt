@@ -3,7 +3,7 @@
 # L3 剔全端口 RST 死服务；L4 剔挂售页/CF 配置错误页（1000/1004/1014/1018/1023）；
 # CF「探测方被挡」类（1005-1012/1020）与「可能临时」类（1016/1033/530）一律保留；
 # unknown 与鉴权墙超时保守保留
-# 最近刷新: 2026-12-21 13:59 UTC  上游 35995 -> alive 26969 - parked(ip) 66 - parked(ns) 23 - tcp-dead 67 - sale 547 = 26266
+# 最近刷新: 2026-12-28 15:19 UTC  上游 36127 -> alive 27146 - parked(ip) 66 - parked(ns) 43 - tcp-dead 61 - sale 548 = 26428
 000webhost.com
 01.org
 030buy.com
@@ -23,6 +23,7 @@
 10bet.com
 10conditionsoflove.com
 10musume.com
+1111mode.xyz
 111666.best
 112263.com
 114av.xyz
@@ -38,7 +39,6 @@
 123dmake.com
 123dnews.com
 123rf.com
-123sex.top
 123videos.tv
 126728.net
 128100.xyz
@@ -112,6 +112,7 @@
 18mh.co
 18mh.me
 18mh.net
+18novel.xyz
 18onlygirls.com
 18porncomic.com
 18porno.tv
@@ -125,7 +126,6 @@
 191porn.com
 1984bbs.com
 1984bbs.org
-1992qq.xyz
 1bao.org
 1bokeponline.top
 1classtube.com
@@ -141,7 +141,6 @@
 1lib.pl
 1lib.sk
 1lib.to
-1lib.tw
 1mobile.tw
 1password.ca
 1password.co
@@ -173,7 +172,6 @@
 20thcenturystudios.com.au
 20thcenturystudios.com.br
 20thcenturystudios.jp
-21andy.com
 21centuryaccess.com
 21hub.com
 21naturals.com
@@ -188,7 +186,6 @@
 24porn.com
 24porn.pro
 25u.com
-265.com
 2789av.com
 2adultflashgames.com
 2beeg.me
@@ -202,7 +199,6 @@
 2dgen.com
 2du5.com
 2dust.link
-2gayboys.com
 2gis.ae
 2gis.am
 2gis.az
@@ -418,7 +414,6 @@
 81tower.com
 82mvmv.com
 85cc.us
-85st.com
 85tube.com
 8664av.com
 881903.com
@@ -452,6 +447,7 @@
 91jinman.com
 91md.me
 91nt.com
+91oo.xyz
 91porn.best
 91porn.com
 91porn.group
@@ -490,7 +486,6 @@
 99re.com
 99thz.cc
 99thz.com
-9anime.cz
 9anime.id
 9anime.to
 9anime.ws
@@ -513,6 +508,7 @@
 a-bank.jp
 a-hentai.tv
 a-normal-day.com
+a.mts.ru
 a0pple.net
 a1av.xyz
 a7sex.com
@@ -643,6 +639,7 @@ aclweb.org
 acm.ac.uk
 acm.org
 acmedsci.ac.uk
+acmetoy.com
 acmvalidations.com
 acmvalidationsaws.com
 acnw.com.au
@@ -671,6 +668,8 @@ acu.ac.uk
 aculo.us
 ad-channel.diwodiwo.xyz
 ad-display.diwodiwo.xyz
+ad.games.dmm.com
+ad.mail.ru
 ad4.mail.ru
 ad69.com
 ada.ac.uk
@@ -695,6 +694,7 @@ adelaidebbs.com
 adelaidenow.com.au
 adeventtracker.spotify.com
 adfox.ru
+adfox.yandex.ru
 adfstat.yandex.ru
 adgoogle.net
 adguard-dns.com
@@ -770,6 +770,7 @@ adidasusnews.com
 adinst.com
 adlib.ac.uk
 admeld.com
+admin.recaptcha.net
 admob-cn.com
 admob.com
 adobe-aemassets-value.com
@@ -801,28 +802,38 @@ adorevids.com
 adpl.org.hk
 adporn.cc
 adrn.ac.uk
+ads-api.duolingo.com
 ads-gate.wildberries.ru
 ads-img.mozilla.org
 ads-integration.rustore.ru
 ads-media.wildberries.ru
 ads.ac.uk
+ads.dahlmessenger.com
 ads.icq.com
 ads.mozilla.org
 ads.rustore.ru
+ads.sber.ru
 ads.vk.com
 ads.vk.ru
+ads.yahoo.com
+ads.yandex
 ads.yandex.com
+ads.yandex.ru
 ads.yango.com
+ads.youtube.com
 adsadvisor.io
+adsapp.dahlmessenger.com
 adsapp.telega.info
 adsdk.yandex.ru
 adsense.com
 adsensecustomsearchads.com
 adsenseformobileapps.com
+adservice.google.com
 adsgram.ai
 adstudio-assets.scdn.co
 adtcc.com
 adtidy.org
+adtrafficquality.google
 adult-doujin-free-information-bureau.officialblog.jp
 adult-h.com
 adult-sex-games.com
@@ -858,6 +869,7 @@ adultgamesapk.com
 adultgamescollector.com
 adultgameson.com
 adultgamesportal.com
+adultgamingroom.com
 adultgeek.net
 adulti01.com
 adultinfojpn.com
@@ -877,7 +889,10 @@ adultvideotop.com
 adultvirtualworlds.net
 adv.ozon.ru
 adv.rustore.ru
+adv.vk.com
 adv.vk.ru
+adv.yandex.com
+adv.yandex.ru
 advance-he.ac.uk
 advancediddetection.com
 advancedtherapeutics-cdt.ac.uk
@@ -891,6 +906,8 @@ advert-api.wildberries.ru
 advert-media-api.wildberries.ru
 advertisercommunity.com
 advertiserscommunity.com
+advertising.adobe.com
+advertising.apple.com
 advk.vk.ru
 adwords-community.com
 adwords.com
@@ -964,7 +981,6 @@ ahswingerporno.com
 ahtops.com
 ahtranny.com
 ahua.ac.uk
-ahvideosexe.com
 ai-bank.ru
 ai-sdk.dev
 ai.dev
@@ -1125,7 +1141,6 @@ aisex.com
 ait.org.tw
 aiweiwei.com
 ajplus.net
-ajsands.com
 aka.ms
 akademiye.org
 akaint.net
@@ -1254,7 +1269,6 @@ allinternal.com
 alljackpotscasino.com
 alljapanesepass.com
 allkeyshop.com
-allmomsex.com
 allmovie.com
 allnations.ac.uk
 allover30.com
@@ -1328,6 +1342,7 @@ alpinelinux.org
 alps-wm.ac.uk
 alsalam.ac.uk
 alsod.ac.uk
+alt-ad.mail.ru
 alt.ac.uk
 alt.com
 alt1-mtalk.google.com
@@ -1370,7 +1385,6 @@ amateuranalporn.com
 amateuranalvideos.com
 amateurarchiver.com
 amateurblondegirls.com
-amateurblowjobporn.com
 amateurcool.com
 amateurcuckoldporn.com
 amateure-xtreme.com
@@ -1478,7 +1492,6 @@ amerc.ac.uk
 america.gov
 american.edu
 americangreencard.com
-americanunfinished.com
 americasvoice.news
 americorps.gov
 amerikaninsesi.com
@@ -1520,6 +1533,7 @@ amzn.com
 amzn.to
 amznl.com
 an.mail.ru
+an.yandex.ru
 anacams.com
 anaconda.cloud
 anaconda.com
@@ -1538,9 +1552,15 @@ analpornosex.com
 analqts.com
 analvids.com
 analytics-adv.ozon.ru
+analytics-alv.google.com
+analytics.cloud.unity3d.com
+analytics.facebook.com
 analytics.google.com
 analytics.mobile.yandex.net
+analytics.tiktok.com
+analytics.vk.com
 analytics.vk.ru
+analytics.vpc.duolingo.com
 analytics.wildberries.ru
 analytictech.com
 anandtech.com
@@ -1612,12 +1632,13 @@ annas-archive.gd
 annas-archive.gl
 annas-archive.pk
 annatam.com
+anntw.com
 annualreviews.org
 anobii.com
+anon-v.com
 anon-v.lol
 anontext.com
 anonymise.us
-anonymitynetwork.com
 anonymizer.com
 anonymouse.org
 anpopo.com
@@ -1680,6 +1701,7 @@ apetube.com
 apexlegends.com
 apexprint.com.hk
 aphe.ac.uk
+api-adservices.apple.com
 api-eu.carrotquest.app
 api-eu.carrotquest.io
 api-extractor.com
@@ -1687,7 +1709,9 @@ api-ru.carrotquest.app
 api-ru.carrotquest.io
 api-secure.carrotquest.app
 api-secure.carrottrack.app
+api-secure.recaptcha.net
 api-staging.mindbox.ru
+api-verify.recaptcha.net
 api.ai
 api.carrotquest.app
 api.carrotquest.io
@@ -1699,6 +1723,7 @@ api.mindbox.ru
 api.mixpanel.com
 api.moomoobull.com
 api.palworldgame.com
+api.recaptcha.net
 api.shuaiapi.com
 api.waqi.info
 apiary.io
@@ -1712,7 +1737,6 @@ apisof.net
 apk.tw
 apkbank.ru
 apkcombo.com
-apkdler.com
 apkfind.com
 apkmirror.com
 apkpure.com
@@ -1764,6 +1788,7 @@ apple-imac.com
 apple-inc.net
 apple-online.com
 apple-pay.com
+apple-pay.rs
 apple-store.net
 apple-watch.com.ru
 apple.ae
@@ -1900,6 +1925,7 @@ applehongkong.com
 applehongkong.com.hk
 appleid.berlin
 appleid.com
+appleid.hamburg
 appleimac.com
 appleinsider.com
 appleiphone.hu
@@ -1918,7 +1944,8 @@ applenews.hamburg
 appleonline.com
 appleonline.net
 applepay.berlin
-applepay.rs
+applepay.co.rs
+applepay.info
 applepaymerchantsupplies.info
 applepaysupplies.berlin
 applepaysupplies.com
@@ -1982,9 +2009,10 @@ applle.com
 applw.com
 appmedia.jp
 appmediagroup.com
+appmetrica.yandex.com
+appmetrica.yandex.ru
 approvedusedbmw.com
 apps.evozi.com
-apps5.oingo.com
 appsflayer.com
 appshopper.com
 appsmail.ru
@@ -2012,7 +2040,6 @@ arabicrt.ru
 arabidopsis.org
 arabnek.com
 arabxn.com
-arabxnxx.org
 arabysexy.com
 arabysexy.mobi
 arc.ac.uk
@@ -2025,12 +2052,11 @@ archangel.ac.uk
 archer.ac.uk
 architectural-cadcam.com
 archive-it.org
-archive.fo
 archive.is
+archive.li
 archive.md
 archive.org
 archive.ph
-archive.today
 archive.vn
 archiveofourown.com
 archiveofourown.net
@@ -2141,7 +2167,6 @@ asia-pay.ru
 asiacrazy.xyz
 asiaharvest.org
 asiamoviepass.com
-asian-anal-sex.com
 asianage.com
 asianboygay.com
 asiancamgirllive.com
@@ -2154,7 +2179,6 @@ asiangfvideos.com
 asiangirlsnextdoor.com
 asiangooglenetwork.com
 asianphd.com
-asianporn.rest
 asianpornjav.com
 asianpornlabs.com
 asianpornmovies.com
@@ -2169,6 +2193,7 @@ asianxxxvideos.cc
 asiaone.com
 asiasociety.org
 asiatgp.com
+asiatimes.com
 asiatoday.us
 ask.com
 askfacebook.net
@@ -2200,7 +2225,6 @@ assets.nxtrace.org
 assets1.xboxlive.com
 assets2.xboxlive.com
 assetsadobe.com
-assimp.org
 assistirhentai.com
 assoass.com
 associationforpoliticalthought.ac.uk
@@ -2417,7 +2441,6 @@ avcnn.com
 avcrempie.com
 avday.tv
 avdb.in
-avdb.tv
 avelip.com
 aventertainments.com
 avermedia.com
@@ -2429,6 +2452,7 @@ avgigi.com
 avgle.com
 avgle.net
 avgod.club
+avhbo.com
 avhd101.com
 avhome.one
 avhu.com
@@ -2444,6 +2468,7 @@ avizoon.site
 avizoone.com
 avjb.com
 avjoy.me
+avmo.pw
 avmoo.click
 avmoo.com
 avmoo.net
@@ -2494,8 +2519,8 @@ awseducate.net
 awseducate.org
 awsthinkbox.com
 awstrust.com
+awwcn.xyz
 awxcdn.com
-axbdoll.com.tw
 axept.io
 axios.com
 axureformac.com
@@ -2540,6 +2565,7 @@ b-ok.cc
 b-ok.global
 b-ok.org
 b.hatena.ne.jp
+b0ne.com
 b2.mail.ru
 b2c-digest.ru
 b3boos.com
@@ -2589,6 +2615,7 @@ badiucao.com
 badjojo.com
 badoinkvr.com
 badoo.com
+badsexygirl.com
 badteenspunished.com
 badvirtue.com
 baeb.com
@@ -2674,7 +2701,6 @@ barnfield.ac.uk
 barnsley.ac.uk
 barricades.ac.uk
 barrons-advisor.com
-barrons-conferences.com
 barrons.com
 bars.ac.uk
 barton-peveril.ac.uk
@@ -2741,6 +2767,7 @@ bbhub.io
 bbk.ac.uk
 bbkz.com
 bbnradio.org
+bbqm1.xyz
 bbr.ru
 bbs-tw.com
 bbs.boingboing.net
@@ -3129,6 +3156,7 @@ biowarestore.com
 bioyork.ac.uk
 bips.ac.uk
 biqle.org
+bird.so
 birkbeck.ac.uk
 birmingham-nottingham.ac.uk
 birmingham.ac.uk
@@ -3368,6 +3396,7 @@ bloomsbury.ac.uk
 bloomsburycollections.com
 bloomsburydesignlibrary.com
 bloomsburydtc.ac.uk
+bloomsburyinstitute.ac.uk
 blowjobit.com
 blox.com
 blpcareers.com
@@ -3829,7 +3858,6 @@ books.com.tw
 booksc.eu
 booksc.me
 booksc.org
-booksc.xyz
 bookshome.net
 booksinprint.com
 bookstagram.com
@@ -3941,6 +3969,7 @@ brazzers-xxx.net
 brazzers.com
 brazzers.xxx
 brazzersnetwork.com
+brazzfan.com
 brc.ac.uk
 brdteengal.com
 breached.to
@@ -3949,7 +3978,6 @@ breakgfw.com
 breaking911.com
 breakingofbritain.ac.uk
 breakingtweets.com
-breakwall.net
 breath-takers.com
 breitbart.com
 brent-acl.ac.uk
@@ -3980,6 +4008,7 @@ bridgestone.com.co
 bridgestone.com.mx
 bridgestone.com.sg
 bridgestone.com.tw
+bridgestone.com.vn
 bridgestoneamericas.com
 bridgestonearena.com
 bridgestonecomercial.cl
@@ -4000,6 +4029,7 @@ bridgestonetire.ca
 bridgestonetire.com
 bridgestonetyre.com.my
 bridgestonevan.com
+bridgestonewx.com
 bridgwater.ac.uk
 briefdream.com
 brightcove.com
@@ -4030,6 +4060,7 @@ britishmuseum.ac.uk
 brizzly.com
 brnc.ac.uk
 brni.com
+broadbook.com
 broadcast.co.nz
 broadcom.com
 broadpressinc.com
@@ -4052,6 +4083,7 @@ brooksbymelton.ac.uk
 broomsbarn.ac.uk
 brotli.org
 browser-intake-datadoghq.com
+browser.events.data.msn.com
 browser.kagi.com
 browser.run
 browserleaks.com
@@ -4064,6 +4096,7 @@ brutalbdsmtube.com
 brutalfetish.com
 bs-awh.ne.jp
 bs.mail.ru
+bs.yandex.ru
 bsa.ac.uk
 bsaw.ac.uk
 bsbec.ac.uk
@@ -4101,7 +4134,6 @@ btguard.com
 bton.ac.uk
 btspread.com
 btsynckeys.com
-bttzyw.com
 bttzyw.net
 btwrdn.com
 buba.ac.uk
@@ -4145,6 +4177,7 @@ bunbunhk.com
 bunny.net
 bunnycdn.com
 bunnylust.com
+bunshun.jp
 burningcamel.com
 burnley.ac.uk
 burstly.net
@@ -4245,7 +4278,6 @@ bybit.eu
 bybit.kz
 bybitglobal.com
 byjav.me
-byjhd.com
 bynet.co.il
 bypasscensorship.org
 byrut.org
@@ -4285,6 +4317,7 @@ cadoverlay.com
 cadren.com
 caepr.ac.uk
 caerdydd.ac.uk
+cafe.github.com
 cafepress.com
 cafmad.ac.uk
 cafre.ac.uk
@@ -4496,6 +4529,7 @@ carabinasypistolas.com
 carbo-biocrop.ac.uk
 carbobiocrop.ac.uk
 carbon.com
+carcare-and-tireshop.jp
 card.io
 cardiff.ac.uk
 cardiffandvalecollege.ac.uk
@@ -4614,7 +4648,6 @@ cc18.biz
 cc18.tv
 cc18tv.com
 ccap.ac.uk
-ccav69.info
 cccat.io
 cccep.ac.uk
 cccr.ac.uk
@@ -4679,9 +4712,11 @@ cdn77.com
 cdnews.com.tw
 cdnjs.com
 cdnpure.com
+cdns.com.tw
 cdnuc.vip
 cdnvideo.ru
 cdnvideohub.com
+cdp.cloud.unity3d.com
 cdp1989.org
 cdprojekt.com
 cdprojekt.red
@@ -4802,7 +4837,6 @@ channelnewsasia.com
 chanworld.org
 chaoex.com
 chaos.social
-chapm25.com
 character.ai
 chargenow.com
 chargenowusa.com
@@ -4853,7 +4887,6 @@ chengjuanseo.com
 chenpokong.com
 chenpokongvip.com
 cherry-tale.com
-cherryasia.com
 cherrybrady.com
 cherrynudes.com
 cherrypai.com
@@ -4867,6 +4900,8 @@ chesterfield.ac.uk
 chesterfieldcollegegroup.ac.uk
 chhongbi.org
 chi.ac.uk
+chiangraitimes.com
+chibanippo.co.jp
 chicagolandbmw.com
 chichester.ac.uk
 chichestercollegegroup.ac.uk
@@ -4941,6 +4976,7 @@ chineseposters.net
 chineseradioseattle.com
 chinesespanking.com
 chineseupress.com
+chingcheong.com
 chinman.net
 chintaidx.com
 chipcore.com
@@ -4977,6 +5013,7 @@ chrysaliscourses.ac.uk
 chtf.org.tw
 chubold.com
 chubun.com
+chugoku-np.co.jp
 chuizi.net
 chuls.ac.uk
 chunja19.net
@@ -5078,11 +5115,13 @@ civilmedia.tw
 civilwarpetitions.ac.uk
 civisec.org
 civitai.com
+cixiaoya.club
 cixp.net
 ciyuanjie.cc
 ck101.com
 ckcdn.com
 cl.ly
+clad.ac.uk
 clamwin.com
 clannad-movie.jp
 claravenger.com
@@ -5120,11 +5159,11 @@ clc-london.ac.uk
 clck.ru
 clck.yandex.com
 clck.yandex.net
+clck.yandex.ru
 clck.yango.com
 clco.cc
 cldr.unicode.org
 cleansite.info
-cleansite.us
 clearasil.us
 clearflo.ac.uk
 clearharmony.net
@@ -5140,6 +5179,7 @@ click.rustore.ru
 clickedu.co.uk
 clickserve.cc-dt.com
 clickserver.googleads.com
+clickstream.sberbank.ru
 clien.net
 cliffcollege.ac.uk
 climate-lab-book.ac.uk
@@ -5264,6 +5304,7 @@ cnet.co.kr
 cnet.com
 cnet.de
 cnetfrance.fr
+cnews.com.tw
 cnivogue.com.au
 cnn.com
 cnn.it
@@ -5276,6 +5317,7 @@ cnnmoney.com
 cnnpolitics.com
 cnpmjs.org
 cnpolitics.org
+cnproxy.com
 cnyes.com
 co-op.ac.uk
 co.ng.mil
@@ -5364,6 +5406,8 @@ collaboraoffice.com
 collateralmurder.com
 collectionofbestporn.com
 collective99.com
+collector.github.com
+collector.xhamster.com
 colleee.net
 college-falmouth.ac.uk
 collegedevelopmentnetwork.ac.uk
@@ -5392,7 +5436,6 @@ cometotheduckside.com
 comfy.org
 comfyregistry.org
 comic-growl.com
-comic-mega.me
 comicbox.xyz
 comicbushi-web.com
 comics.ac.uk
@@ -5432,6 +5475,7 @@ conda.io
 condenastcollege.ac.uk
 conel.ac.uk
 confetti.ac.uk
+config.uca.cloud.unity3d.com
 configuration-lb.ls-apple.com.akadns.net
 conform.ac.uk
 connaissancesfinancierespratiques.ca
@@ -5522,6 +5566,7 @@ cougarsexmovies.com
 coulsdon.ac.uk
 counsellingresearch.ac.uk
 counter.social
+counter.yandex.ru
 countytraining.ac.uk
 coup.ac.uk
 coupang.com
@@ -5537,7 +5582,6 @@ covenantswatch.org.tw
 coventrycollege.ac.uk
 coverartarchive.org
 covid19-rx.org
-covid19rx.org
 cowboom.com
 coze.com
 cp44.net
@@ -5558,7 +5602,6 @@ crashlytics.com
 crates.io
 craven-college.ac.uk
 crawley.ac.uk
-crazyav.xyz
 crazybook.xyz
 crazyfiction.xyz
 crazylivecams.com
@@ -5632,7 +5675,6 @@ crucible-cetl.ac.uk
 cruel-furies.com
 cruisse.ac.uk
 crunchyroll.com
-crustwebsites.net
 cruxpool.com
 crypto.com
 cryptocompare.com
@@ -5668,6 +5710,7 @@ ct.org.tw
 ctan.org
 ctao.org
 ctc.ac.uk
+ctcrm.ac.uk
 ctee.com.tw
 ctg.ac.uk
 ctinews.com
@@ -5699,6 +5742,7 @@ cuckoldwifetube.com
 cuckporn.com
 cuckvideos.com
 cuckwatchingwife.com
+cuckwimp.com
 cuebic.biz
 cuhk.edu.hk
 cuhk.hk
@@ -5799,7 +5843,6 @@ czechvr.com
 czechwifeswap.com
 d-fukyu.com
 d-trust.net
-d-upp.com
 d.cash
 d.pr
 d0z.net
@@ -5827,6 +5870,7 @@ daftsex-hd.com
 daftsex.com
 dagelijksestandaard.nl
 dagfs.com
+dahlmessenger.com
 daidostup.ru
 dailybasis.com
 dailym.ai
@@ -6187,6 +6231,7 @@ delltechcenter.com
 delltechnologies.com
 delltechnologiescapital.com
 delltechnologiesworld.com
+delta-dubbing.online
 deluxe.com.hk
 delvenetworks.com
 demand.ac.uk
@@ -6314,6 +6359,7 @@ dfvpn.com
 dgaqp.com
 dgg.gg
 dghe.ac.uk
+dgwav.com
 dh.net
 dharamsalanet.com
 dharmakara.net
@@ -6329,7 +6375,9 @@ dialogflow.com
 diamantewebcam.com
 diamm.ac.uk
 diamond.ac.uk
+diamond.jp
 diamondgirlstudio.com
+dianapost.com
 dianepoppos.com
 diaoda.co
 diaoyuislands.org
@@ -6424,7 +6472,6 @@ discourse.group
 discourse.org
 discovereconomics.ac.uk
 discovershiretoko.org
-discoveryinvestigations.ac.uk
 discoveryplus.com
 discreet.com
 discuss.com.hk
@@ -6557,7 +6604,6 @@ dlsitenews.com
 dlsitestudio.com
 dlyoutube.com
 dm-event.net
-dm530.net
 dmcdn.net
 dmed.technology
 dmgmediaprivacy.co.uk
@@ -6577,7 +6623,6 @@ dmu.ac.uk
 dmvote.com
 dmwake.com
 dmwash.com
-dmweak.com
 dmwing.com
 dmwish.com
 dmword.com
@@ -6759,7 +6804,6 @@ drns.ac.uk
 drobbox.pro
 drom.ru
 dronedj.com
-dropbooks.tv
 dropbox.com
 dropbox.tech
 dropboxapi.com
@@ -6796,6 +6840,7 @@ dsl.ac.uk
 dslr.net
 dslreports.com
 dsmtp.com
+dssott.com
 dst-dtc.ac.uk
 dstk.dk
 dswz88.xyz
@@ -6964,6 +7009,7 @@ dyndns-ip.com
 dyndns-pics.com
 dyndns.org
 dyndns.pro
+dynssl.com
 dynu.com
 dynu.net
 dynupdate.no-ip.com
@@ -7227,6 +7273,7 @@ ebookservice.tw
 ebrc.ac.uk
 ebsco.com
 ebscohost.com
+ebtcbank.com
 ebuyer.com
 ecc.ac.uk
 ecchinohentai.ru
@@ -7246,7 +7293,6 @@ ecpa.fr
 ecspublisher.com
 ecuatorianas.best
 ed-coll.ac.uk
-ed.ac.uk
 ed6.ac.uk
 edadeal.ru
 edbi.ir
@@ -7374,7 +7420,6 @@ emac.co.in
 emac.in
 emaga.com
 emagic.de
-emahsn.ac.uk
 emanna.com
 emb.ru
 embark-studios.com
@@ -7398,6 +7443,7 @@ emilylau.org.hk
 emojipedia.org
 emory.edu
 empflix.com
+empornium.site
 emr.ac.uk
 ems-ph.org
 ems.ac.uk
@@ -7575,7 +7621,6 @@ eriversoft.com
 erlang.org
 ernestmandel.org
 ernw.ac.uk
-ero-kawa.com
 ero-labs.cloud
 ero-labs.com
 ero-labs.fun
@@ -7592,20 +7637,19 @@ erodou.tousatu.fun
 erodouga.8sp.biz
 erodougazo.com
 erodoujinlog.com
+eroelog.com
 erofights.com
 erofullsets.net
 erofus.com
 erogames.com
 erogazopple.com
 erogazou-pinkline.com
-erogazoufactory.com
 eroge-road.com
 erohentai.net
 erolabs.cloud
 erolabs.com
 erolabs.net
 erolabs.online
-eromanga-kingdom.com
 eromangajukujo.com
 eromazofu.com
 erome.com
@@ -7621,7 +7665,6 @@ erothots.co
 erotic-artsites.com
 erotic-hentai.com
 erotic-photos.net
-eroticart-top100.com
 eroticbeauties.net
 erotichdworld.com
 eroticsaloon.net
@@ -7703,7 +7746,6 @@ estudio360.com.co
 estudiopenthouse.com
 esurance.com
 etaa.org.au
-etadult.com
 etaiwannews.com
 etbc.com.hk
 etextbooks.ac.uk
@@ -7719,6 +7761,7 @@ etizer.org
 etnet.com.hk
 etokki.com
 etools.ncol.com
+etowns.net
 etowns.org
 etpress.com.hk
 etradebook.ru
@@ -7826,7 +7869,6 @@ extensionworkshop.com
 extmatrix.com
 extraasian.com
 extrabux.com
-extreme-board.com
 extremepornfilms.com
 extremetube.com
 exx.com
@@ -7836,7 +7878,6 @@ exxxtrasmall1.com
 eyevio.jp
 eyny.com
 ezpeer.com
-ezua.com
 f-droid.com
 f-droid.org
 f-secure.com
@@ -7846,7 +7887,6 @@ f2pool.com
 f5pf.com
 f6.dev
 f6.ru
-f6.security
 f8.com
 f95zone.to
 faacebok.com
@@ -8138,7 +8178,6 @@ falundafaindia.org
 falundafamuseum.org
 falungong.club
 falungong.de
-falungong.org.uk
 falunhr.org
 faluninfo.de
 faluninfo.net
@@ -8197,6 +8236,7 @@ fantom.foundation
 fantv.hk
 fanza.jp
 fap18.net
+fap666.com
 fapality.com
 fapcat.com
 fapdu.com
@@ -8221,7 +8261,6 @@ fapster.xxx
 faptitans.com
 fapvid.com
 fapxl.com
-faqserv.com
 faraday.ac.uk
 fareastpornhub.com
 fareham.ac.uk
@@ -8323,13 +8362,13 @@ fce.gg
 fcebook.com
 fcebookk.com
 fcfacebook.com
+fcmatch.google.com
 fcrt.ac.uk
 fcw.xxx
 fcww0.com
 fda.gov.tw
 fdacebook.info
 fdbox.com
-fdc64.de
 fdc64.org
 fdf.ac.uk
 fdiintelligence.com
@@ -8397,7 +8436,6 @@ fffucked.com
 fflick.com
 fflm.ac.uk
 fflnk.net
-fflogs.com
 ffmpeg.org
 ffprofile.com
 fgacebook.com
@@ -8647,6 +8685,7 @@ flyingjizz.com
 flyvpn.com
 flyzy2005.com
 fm4.jp
+fmav51.icu
 fmc.ac.uk
 fmcebook.com
 fmdesktop.com
@@ -8718,7 +8757,6 @@ fotolia.com
 fotoscaserasx.com
 foundationdb.org
 foundationdns.com
-foundationdns.net
 foundationdns.org
 foundationyear.ac.uk
 fountmedia.io
@@ -8872,7 +8910,6 @@ fpo.xxx
 fqcebook.com
 fqok.org
 fra.ac.uk
-fracebook.com
 fragment.com
 fragrancebay.com
 framer.com
@@ -8923,7 +8960,6 @@ freechatnow.com
 freechina.net
 freecodecamp.org
 freede.tech
-freedert.online
 freedl.org
 freedom.gov
 freedomcollection.org
@@ -8941,7 +8977,6 @@ freefq.com
 freefuckvids.com
 freegao.com
 freegaypornfinder.com
-freegpt.es
 freegpt.tech
 freehdinterracialporn.in
 freehdvideos.xxx
@@ -8980,7 +9015,9 @@ freesexgames.ws
 freesexyindians.com
 freesexyindians.org
 freess.org
+freessh.us
 freessl.com
+freetcp.com
 freeterabox.com
 freetibet.net
 freetibet.org
@@ -9015,7 +9052,6 @@ friday.tw
 friendbook.info
 friendfed.com
 friendfeed-api.com
-friendfeed-media.com
 friendfeed.com
 friendfeedmedia.com
 friendfinder.com
@@ -9043,13 +9079,11 @@ fscked.org
 fsdn.com
 fse.tv
 fsem.ac.uk
-fslra.ac.uk
 fsmone.com
 fsmone.com.hk
 fsmone.com.my
 fssta.com
 fst.ac.uk
-fstopimages.com
 fsurf.com
 ft.com
 ftadviser.com
@@ -9067,7 +9101,6 @@ fu62.vip
 fubo.tv
 fucd.com
 fuchsia.dev
-fuck-xxx-movies.com
 fuck.com
 fuck.sc
 fuck55.net
@@ -9099,7 +9132,6 @@ fulldesisex.com
 fullerconsideration.com
 fullfuli.com
 fullhdxxx.com
-fulloutsourcing.jp
 fullpornnetwork.com
 fullservicegame.com
 fullsexmovs.com
@@ -9290,7 +9322,6 @@ garena.tv
 garena.tw
 garena.vn
 garotaporno.com
-gartlive.com
 garudalinux.org
 gate-project.com
 gate.ac.uk
@@ -9311,7 +9342,6 @@ gay1069sex.com
 gay4tube.com
 gayapatal.com
 gayasianamateurs.com
-gayasianxxx.com
 gaybf.com
 gayboystube.com
 gaybubble.com
@@ -9411,6 +9441,7 @@ gem.ac.uk
 gemfire.net
 gemfury.com
 gemini.com
+gemini.yahoo.com
 gemma.ai
 gen.lib.rus.ec
 gen2.ac.uk
@@ -9443,7 +9474,6 @@ geotrust.com
 geph.io
 ger.file.myqcloud.com
 geraldoatlarge.com
-gerc.ac.uk
 gerefoundation.org
 gerritcodereview.com
 gesoten.com
@@ -9531,6 +9561,7 @@ gfbv.de
 gfiber.com
 gfleaks.com
 gfpics.com
+gfpornmovies.com
 gfpornvideos.com
 gfrevenge.com
 gfw.report
@@ -9577,7 +9608,6 @@ giratina.com
 girl-secret.com
 girlbanker.com
 girlfriendgalleries.net
-girlfriendhomeporn.com
 girlfriendvideos.com
 girlfriendvids.net
 girlfuckshorse.net
@@ -9653,6 +9683,7 @@ globalbanking.ac.uk
 globaledu.org
 globaljihad.net
 globalmediaoutreach.com
+globalnewstv.com.tw
 globalriskregulator.com
 globalsecurity.org
 globalshakespeare.ac.uk
@@ -9746,8 +9777,10 @@ gmsa.ac.uk
 gmx.net
 gnatwork.ac.uk
 gnci.org.hk
+gnom-cham.com
 gnome.org
 gnu.org
+gnzi.xyz
 go-disneyworldgo.com
 go-gaytube.com
 go-lang.com
@@ -10046,6 +10079,7 @@ google.vg
 google.vn
 google.vu
 google.ws
+googleadapis.l.google.com
 googleadservices-cn.com
 googleadservices.com
 googleanalytics.com
@@ -10057,7 +10091,6 @@ googleartproject.com
 googleblog.com
 googlebot.com
 googlecapital.com
-googlecensorship.org
 googlecert.net
 googlechinawebmaster.com
 googlecode.com
@@ -10142,7 +10175,6 @@ gouhuo.qq.com
 gov.tw
 gowales.ac.uk
 gower.ac.uk
-gowercollege.ac.uk
 gowercollegeswansea.ac.uk
 gpb.ru
 gpstatic.com
@@ -10155,6 +10187,7 @@ gputechconf.eu
 gputechconf.in
 gputechconf.jp
 gr-assets.com
+gr8domain.biz
 gr8name.biz
 grabhentai.com
 grabpussy.com
@@ -10170,7 +10203,6 @@ grafana.net
 graias.com
 graiasmovies.com
 grammaly.com
-grandepornogratis.com
 grandfuckauto.xxx
 grandtrial.org
 graneodin.com.mx
@@ -10181,6 +10213,8 @@ grannylovesyoungcock.com
 grannytube.net
 grantham.ac.uk
 granulate.io
+graph-fallback.instagram.com
+graph.instagram.com
 graph.org
 grapheneos.app
 grapheneos.ca
@@ -10213,7 +10247,6 @@ greatfirewallofchina.net
 greatfirewallofchina.org
 greatgame.asia
 greatretroporn.com
-greatroc.org
 greatroc.tw
 green-box-tv.com
 greenbankcollege.ac.uk
@@ -10263,7 +10296,6 @@ gsa.ac.uk
 gscanada.info
 gsccdn.com
 gshow.com
-gshow.com.br
 gslink.us
 gsmd.ac.uk
 gsrc.io
@@ -10286,13 +10318,14 @@ guardster.com
 gucci.com
 guccimuseo.com
 guccitimeless.com
+guifw.xyz
 guifw2.top
 guildford.ac.uk
 guildhe.ac.uk
 guim.co.uk
 gumroad.com
 gumtree.sg
-gun-world.net
+gunosy.com
 gunsamerica.com
 gunsandammo.com
 guochantube.com
@@ -10303,7 +10336,6 @@ gv.com
 gvlib.com
 gvm.com.tw
 gvt1-cn.com
-gvt2-cn.com
 gw-partnership.ac.uk
 gw2ru.com
 gw4-cat.ac.uk
@@ -10325,7 +10357,6 @@ h-china.org
 h-doujinshi.xyz
 h-flash.com
 h-moe.com
-h-top.supertop-100.com
 h-webtoon.com
 h0930.com
 h18ani1.vip
@@ -10339,7 +10370,6 @@ hacg.in
 hacg.me
 hackasaurus.org
 hackday.com.au
-hacken.cc
 hacker.org
 hackerfacebook.com
 hackerguardian.com
@@ -10387,7 +10417,6 @@ handbagsoutletebay.com
 handcraftedsoftware.org
 handjobcumvideos.com
 handjobhub.com
-handjobtube4free.com
 hanime.me
 hanime.tv
 hanime.xxx
@@ -10460,7 +10489,6 @@ hb4bbbbb.pmhcjk.com
 hbg.com
 hbo.bg
 hbo.com
-hbo.cz
 hbo.eu
 hbo.hr
 hbo.hu
@@ -10499,9 +10527,10 @@ hcbdsm.com
 hcctraining.ac.uk
 hcebusiness.ac.uk
 hclips.com
+hcomic.net
+hcpdts.com
 hct.ac.uk
 hd-tubes.com
-hd1999.top
 hdabla.net
 hdbigass.com
 hddgames.cc
@@ -10589,7 +10618,6 @@ hembed.com
 henley.ac.uk
 henleycol.ac.uk
 henshaws.ac.uk
-hentai-ani.me
 hentai-archive.com
 hentai-books.com
 hentai-cosplays.com
@@ -10611,10 +10639,10 @@ hentai.pro
 hentai.to
 hentai.tv
 hentai0.com
+hentai01.com
 hentai2.net
 hentai2012.com
 hentai247.net
-hentai24h.org
 hentai24h.tv
 hentai2games.com
 hentai2read.com
@@ -10631,7 +10659,6 @@ hentaibaka.one
 hentaiblue.com
 hentaibros.com
 hentaichan.live
-hentaichan.me
 hentaicity.com
 hentaicloud.com
 hentaiclub.net
@@ -10657,7 +10684,6 @@ hentaihaven.io
 hentaihaven.me
 hentaihaven.red
 hentaihaven.xxx
-hentaiheadlines.com
 hentaihere.com
 hentaiheroes.com
 hentaihub.xxx
@@ -10697,7 +10723,6 @@ hentaivideoworld.com
 hentaivox.com
 hentaiworld.eu
 hentaiworld.tv
-hentaix.me
 hentaixxxvids.com
 hentaiyes.com
 hentaiz.cc
@@ -10775,9 +10800,9 @@ heyzo.com
 hf.co
 hf.space
 hfals.ac.uk
+hgamer.pro
 hgseav.com
 hh-content.com
-hh.by
 hh.kz
 hh.ru
 hhcdn.ru
@@ -10806,6 +10831,7 @@ hidemyass.com
 hidemycomp.com
 hidive.com
 hifacebook.info
+hifiporn.fun
 hifuli.com
 higfw.com
 highbolt.net
@@ -10834,7 +10860,6 @@ hindawi.com
 hindiweb.com
 hindustantimes.com
 hinet.net
-hiperduct.ac.uk
 hiporn.net
 hippyhillscomix.com
 hison.ac.uk
@@ -10852,7 +10877,6 @@ hitbdsm.com
 hitbtc.com
 hitomi.la
 hitun.io
-hitxhot.com
 hive.blog
 hiveon.net
 hivepress.io
@@ -10861,8 +10885,6 @@ hizb-ut-tahrir.info
 hizb-ut-tahrir.org
 hizbuttahrir.org
 hjd2048.com
-hk.chinamobile.com
-hk.file.myqcloud.com
 hk.gradconnection.com
 hk.jiepang.com
 hk.weibo.com
@@ -10955,6 +10977,7 @@ hochu.tv
 hoes.com
 hoge.7jp.info
 hojemacau.com.mo
+hokkaido-np.co.jp
 hokkoku.co.jp
 hola.com
 hola.org
@@ -11009,6 +11032,7 @@ hongzhi.li
 honkaiimpact3.com
 honkaistarrail.com
 honnaka.jp
+honven.xyz
 hoodamateurs.com
 hooligapps.com
 hooloo.tv
@@ -11128,11 +11152,11 @@ hpapplicationscenter.com
 hpbestbuy.com
 hpbluecarpet.com
 hpbluecarpet.net
-hpbundle.com
 hpc-midlands-plus.ac.uk
 hpcampus.com
 hpcatridge.com
 hpceo.com
+hpcodewarsbcn.com
 hpcomputers.com
 hpcomputerservices.com
 hpconnected.com
@@ -11176,7 +11200,6 @@ hpmobile.com
 hpofficejetprinter.com
 hponlinehelp.com
 hponlineprinting.com
-hpoolsfc.ac.uk
 hppavillionlaptop.com
 hpprinterdrivers.com
 hpprintersupplies.com
@@ -11215,6 +11238,7 @@ hqjapanesesex.com
 hqmovies.com
 hqporner.com
 hqseek.com
+hqtrannytube.com
 hqtube.xxx
 hqxxxmovies.com
 hrbdt.ac.uk
@@ -11236,6 +11260,7 @@ hsbc.bm
 hsbc.co.id
 hsbc.co.in
 hsbc.co.jp
+hsbc.co.kr
 hsbc.co.mu
 hsbc.co.nz
 hsbc.co.th
@@ -11258,7 +11283,6 @@ hsbc.com.vn
 hsbc.de
 hsbc.fr
 hsbc.lk
-hsbc.uk
 hsbcamanah.com.my
 hsbcinnovationbanking.com
 hsbcnet.com
@@ -11284,6 +11308,7 @@ htl.li
 htlvbooks.com
 html5rocks.com
 htnewbooks.com
+htp.ac.uk
 http-intake.logs.us5.datadoghq.com
 httpfacebook.com
 https443.net
@@ -11388,7 +11413,6 @@ humbox.ac.uk
 humbug.ac.uk
 humoron.com
 hung-ya.com
-hungryclit.com
 hunk.ws
 huntingdon.ac.uk
 huobi.co
@@ -11434,6 +11458,7 @@ hyread.com.tw
 hysbys.ac.uk
 i-cable.com
 i-cablecomm.com
+i-meihua.com
 i-mobile.co.jp
 i-o-u.info
 i-part.com.tw
@@ -11447,6 +11472,8 @@ i818hk.com
 i91av.org
 i91dz.com
 iaablog.com
+iad.apple.com
+iadsdk.apple.com
 iafd.com
 ials.ac.uk
 iam.soy
@@ -11489,6 +11516,7 @@ ic.ac.uk
 icac.ac.uk
 icair.ac.uk
 icams.com
+icashpassport.com.mx
 icca.ac.uk
 iccf.com
 icedrive.net
@@ -11559,6 +11587,7 @@ icq.biz
 icq.com
 icq.de
 icq.eu
+icq.fr
 icq.im
 icq.mobi
 icq.org
@@ -11569,7 +11598,6 @@ icq5.com
 icqanywhere.com
 icqbrasil.com
 icqbrazil.com
-icqchat.com
 icqflirting.com
 icqgame.com
 icqgames.com
@@ -11601,6 +11629,7 @@ ideapocket.com
 ideco.ru
 idecosoftware.ru
 idelreal.org
+idemocracy.asia
 identrust.com
 idgo.ac.uk
 idiomconnection.com
@@ -11861,6 +11890,7 @@ imems.ac.uk
 imet.ac.uk
 img.ly
 img.picgo.net
+imgasd.com
 imgbb.com
 imgcrl.org
 imgix.com
@@ -11909,6 +11939,7 @@ incloak.com
 inclusivegrowthscore.com
 incoming-telemetry.thunderbird.net
 incoming.telemetry.mozilla.org
+incredibox.fr
 incy.cc
 ind.sh
 independent.co.uk
@@ -11962,7 +11993,6 @@ infura.io
 ingads.com
 ingka.com
 ingkacentres.com
-ingobank.ru
 ingress.com
 inherit.live
 inhumanity.com
@@ -12001,6 +12031,7 @@ insiderdevtour.com
 insiderintelligence.com
 insidevoa.com
 insight.tech
+insights-collector.gog.com
 inspire-dtp.ac.uk
 instaadder.com
 instabang.com
@@ -12190,7 +12221,6 @@ intel.sk
 intel.sn
 intel.sv
 intel.sx
-intel.tf
 intel.tj
 intel.tl
 intel.tm
@@ -12234,7 +12264,6 @@ intelreimbursement.com
 intelsalestraining.com
 intelsecurity.com
 intelserveredge.com
-intelstore.com
 inteltechnologyprovider.com
 interactcbt.ac.uk
 interactivebrokers.ca
@@ -12320,6 +12349,7 @@ ipadair.fr
 ipadair.hk
 ipadair.ie
 ipadair.jp
+ipadair.tw
 ipadaustralia.com
 ipaddress.com
 ipadmini.cm
@@ -12330,15 +12360,14 @@ ipcc-wg3.ac.uk
 ipdefenseforum.com
 ipem.ac.uk
 ipfire.org
-ipfs.best-practice.se
 ipfs.eth.aragon.network
 ipfs.fleek.co
 ipfs.io
 ipfs.lain.la
-ipfs.runfission.com
 ipfs.tech
 ipgc.ac.uk
 iphone.cm
+iphone.com
 iphone.com.au
 iphone.com.gr
 iphone.es
@@ -12436,6 +12465,7 @@ irscl.ac.uk
 is-a-hunter.com
 is.gd
 isaacmao.com
+isasecret.com
 isbgpsafeyet.com
 isc.ac.uk
 isc.sans.edu
@@ -12471,8 +12501,6 @@ issuu.com
 istar.ac.uk
 istars.co.nz
 istarshine.com
-istef.info
-istent.co.kr
 istockphoto.com
 istripper.com
 isunaffairs.com
@@ -12480,7 +12508,7 @@ isuntv.com
 isupportuyghurs.org
 isvc.ac.uk
 it-katok.ru
-it-piknik.ru
+it-picnic.ru
 it-territory.com
 ita-do.com
 itaeromanga.com
@@ -12500,7 +12528,6 @@ itgonglun.com
 ithome.com.tw
 itiger.com
 itigerup.com
-itirex.ru
 itisatrap.org
 itmedia.co.jp
 itnel.com
@@ -12571,6 +12598,7 @@ izaobao.us
 izatcloud.net
 izbank.ir
 izihost.org
+j-cast.com
 j.mp
 j2objc.org
 jabcomix.com
@@ -12578,7 +12606,6 @@ jable.org
 jable.tv
 jackjia.com
 jade-net-home.com
-jade.ac.uk
 jamaat.org
 jamanetwork.com
 jambotube.com
@@ -12604,7 +12631,6 @@ japanhdv.com
 japanknowledge.com
 japanporn.tv
 japantimes.co.jp
-japanxxxfilms.com
 japteenx.com
 japxtube.com
 jasmin.ac.uk
@@ -12639,7 +12665,6 @@ java.net
 javakiba.org
 javbabe.net
 javbangers.com
-javbest.tv
 javbobo.com
 javbooks.com
 javbraze.com
@@ -12702,13 +12727,11 @@ javmodel.com
 javmoo.xyz
 javmost.com
 javmost.cx
-javmost.xyz
 javmuch.com
 javmulu.net
 javopen.co
 javplatform.com
 javpop.com
-javpop.link
 javporn.ws
 javpost.net
 javprice.com
@@ -12729,10 +12752,12 @@ javsky.tv
 javspanking.com
 javstar.club
 javstore.net
+javsx.com
 javtag.net
 javtiful.com
 javtorrent.me
 javtrailers.com
+javtube.cc
 javtube.com
 javtube.net
 javvideoporn.com
@@ -12745,6 +12770,7 @@ javzz.com
 jayspov.net
 jb.gg
 jbe-platform.com
+jbpress.ismedia.jp
 jbtalks.cc
 jbtalks.com
 jbtalks.my
@@ -12778,7 +12804,6 @@ jetbra.in
 jetbrains.ai
 jetbrains.cloud
 jetbrains.com
-jetbrains.dev
 jetbrains.net
 jetbrains.org
 jetbrains.ru
@@ -12792,8 +12817,8 @@ jfrog.com
 jfrog.org
 jga-group.ac.uk
 jgg18.xyz
-jgoodies.com
 jhxl.org
+jhzyw.xyz
 jiangweiping.com
 jiaoyou8.com
 jiayoulu.com
@@ -12829,12 +12854,9 @@ jitouch.com
 jitpack.io
 jitsi.org
 jiuse.ai
-jiuse.com.co
 jiuse.icu
 jiuse6666.com
 jiuse821.com
-jiuse822.com
-jiuse823.com
 jiuse904.com
 jiuse905.com
 jiuzhouyihuo.com
@@ -12844,6 +12866,7 @@ jiyu-kobo.co.jp
 jizzboom.com
 jizzbunker.com
 jizzhut.com
+jizzle.com
 jizzonline.com
 jizzthis.com
 jjgirls.com
@@ -12868,7 +12891,6 @@ jmcomic-fb.vip
 jmcomic-zzz.one
 jmcomic-zzz.org
 jmcomic.me
-jmcomic.rocks
 jmcomic1.me
 jmcomic1.rocks
 jmcomic2.moe
@@ -12916,7 +12938,6 @@ jpg4.info
 jpg4us.net
 jpl.nasa.gov
 jpmorgan.ru
-jpvhub.com
 jquery.com
 jquerymobile.com
 jqueryui.com
@@ -12926,6 +12947,7 @@ js.org
 js.revsci.net
 jsati.com
 jsatmobile.com
+jsbridgestone.com
 jsdelivr.com
 jsdelivr.net
 jshint.com
@@ -12937,10 +12959,12 @@ jubileecentre.ac.uk
 judeporn.com
 judicial.gov.tw
 juggsjoy.com
+juiceced.xyz
 juicytwink.com
 jukujo-club.com
 juliamiles.com
 juliamovies.com
+juliepost.com
 juliereyc.com
 jump.taxi
 jumpwork.ru
@@ -12955,6 +12979,7 @@ justav.net
 justdied.com
 justdoit.us
 justduckit.com
+justfamilyporn.com
 justfreevpn.com
 justfullporn.org
 justgetflux.com
@@ -12973,6 +12998,8 @@ justpaste.it
 justpicsplease.com
 justporn.com
 justporn.link
+justporno.es
+justporno.tv
 justswallows.com
 justtristan.com
 justusboys.com
@@ -12987,12 +13014,10 @@ jwplayer.com
 jwpltx.com
 jwpsrv.com
 jwt.ms
-jyxf.net
 jzydh.com
 k-bnk.ru
 k8s.io
 k9vidz.com
-ka-wai.com
 kaamuu.com
 kadokawa.co.jp
 kaes.ac.uk
@@ -13017,6 +13042,7 @@ kakaocloud.com
 kakaocorp.com
 kakaoent.com
 kakaoenterprise.com
+kakaogamescorp.com
 kakaohealthcare.com
 kakaoilaas.com
 kakaoinvestment.com
@@ -13035,6 +13061,7 @@ kamisama-day.jp
 kamkombank.ru
 kampalaexclusiveescorts.com
 kanald.com.tr
+kanaloco.jp
 kanav.info
 kankan.today
 kannewyork.com
@@ -13049,6 +13076,7 @@ karafarinbank.ir
 karayou.com
 kards.com
 karechat.ai
+karger.com
 karinahart.com
 karing.app
 karlajames.com
@@ -13154,7 +13182,6 @@ keytransparency.org
 kfor.com
 kgisystems.com
 kgslb.com
-kgv.ac.uk
 khabdha.org
 khanacademy.org
 khangar.net
@@ -13247,6 +13274,7 @@ kiwix.org
 kk-whys.co.jp
 kkbox.com
 kkbox.com.tw
+kkddsex7.com
 kkiah.com
 kknews.cc
 kktix.com
@@ -13264,6 +13292,7 @@ knovel.com
 knowledgerush.com
 knowsleycollege.ac.uk
 knowyourmeme.com
+kobe-np.co.jp
 kobe-pastel.com
 kobo.com
 kobobooks.com
@@ -13283,8 +13312,8 @@ koolsolutions.com
 koornk.com
 koranmandarin.com
 korbit.co.kr
-korea.net
 koreanpornmovie.com
+korenan2.com
 korewaeroi.com
 koronapay.com
 koshelek.app
@@ -13349,6 +13378,7 @@ kyodoimages.jp
 kyodonews.jp
 kyodonews.net
 kyofun.com
+kyoto-np.co.jp
 kyurem.com
 kzaobao.com
 kzeng.info
@@ -13444,7 +13474,6 @@ lcb.ac.uk
 lcbs.ac.uk
 lcds.ac.uk
 lcfi.ac.uk
-lcgroup.ac.uk
 lcirah.ac.uk
 lcm.ac.uk
 lcsmerch.com
@@ -13468,13 +13497,14 @@ leaguesharp.info
 leaguoflegends.com
 leakedmeat.com
 leakedzone.com
+leaksmodels.com
 leakxxx.com
-leancloud.com
 leannecrowvideos.com
 leap.ac.uk
 learna.ac.uk
 learnbaes.ac.uk
 learnedsocietywales.ac.uk
+learnharrow.ac.uk
 learnhigher.ac.uk
 learningfreedomandtheweb.org
 learninglink.ac.uk
@@ -13516,12 +13546,12 @@ leicestermuseums.ac.uk
 leighcollege.ac.uk
 leisurecafe.ca
 leisurepro.com
-leliao1.com
 lematin.ch
 lemmynsfw.com
 lemoncams.com
 lemonde.fr
 lencr.org
+lenkino.xxx
 lenporno.net
 lenporno.red
 lenwhite.com
@@ -13548,6 +13578,7 @@ letsdoeit.com
 letsencrypt.com
 letsencrypt.org
 letsfuckme.net
+letsjerk.cc
 letsmoveforabetterworld.com
 lettherebeporn.com
 level-plus.net
@@ -13577,6 +13608,7 @@ lgecareers.com
 lgelectronics.122.2o7.net
 lghvac.com
 lgrecyclingprogram.com
+lhakar.org
 lhasocialwork.org
 lhc.ac.uk
 lhcb.ac.uk
@@ -13586,6 +13618,7 @@ lianhonghong.com
 lianjiajr.net
 liaowangxizang.net
 liberal.org.hk
+liberapay.com
 liberapay.org
 libertysculpturepark.com
 libertytimes.com.tw
@@ -13671,6 +13704,7 @@ link.theplatform.com
 link19college.ac.uk
 link2galleries.com
 link69.com
+linkedin.at
 linkedin.com
 linkedin.sc.omtrdc.net
 linkideo.com
@@ -13699,6 +13733,7 @@ lipsit.ac.uk
 liquid.com
 liquidvpn.com
 lisiku.com
+lisiku1.com
 liss-dtp.ac.uk
 list-manage.com
 list.ru
@@ -13731,6 +13766,7 @@ live.com.au
 live.eu
 liveauction.com
 livecamclips.com
+livecoin.net
 livedoor.jp
 livehdcams.com
 livejasmin.com
@@ -13768,6 +13804,7 @@ ljmu.ac.uk
 lkl.ac.uk
 llakes.ac.uk
 llama.com
+llandrillo.ac.uk
 lma.ac.uk
 lmarena.ai
 lmbooks.com
@@ -13794,6 +13831,8 @@ localpresshk.com
 localxlist.org
 locate.ac.uk
 lockobank.ru
+log-upload-os.hoyoverse.com
+log.dzen.ru
 log.rw
 log.strm.yandex.ru
 logbot.net
@@ -13810,6 +13849,7 @@ logitechg.com
 logitechg.fr
 logmein.com
 logos.com.hk
+logosfilm.co.kr
 loholidayhk.com
 lojaiphone.com.br
 lokinet.org
@@ -13819,7 +13859,6 @@ loli.net
 lolibus.cc
 lolibus.top
 lolipop.jp
-lolita.bet
 lolo.ac.uk
 lolpcs.com
 lolshop.co.kr
@@ -13887,7 +13926,6 @@ love-sextoys.co.uk
 love4porn.com
 love6.tv
 love7.xyz
-loveamateurfacials.com
 lovedolltorso.com
 lovegirls.cam
 lovehomeporn.com
@@ -13910,7 +13948,6 @@ lpsg.com
 lpsnmedia.net
 lrip.org
 lsa.ac.uk
-lsawards.com
 lsbm.ac.uk
 lsbu.ac.uk
 lscollege.ac.uk
@@ -13922,6 +13959,7 @@ lsec.ac.uk
 lsforum.net
 lsgnt-cdt.ac.uk
 lshtm.ac.uk
+lsj40.xyz
 lsjs.ac.uk
 lsm.org
 lsmchinese.org
@@ -13956,6 +13994,7 @@ luckymobile.ca
 luckysrv.de
 ludepress.com
 ludlow-college.ac.uk
+luftoncollege.ac.uk
 luke54.com
 luke54.org
 lululu.one
@@ -13970,7 +14009,6 @@ luscious.net
 lushstories.com
 lustery.com
 lusthero.com
-lustteens.net
 lustylist.com
 lut.ac.uk
 luticlip.com
@@ -13985,6 +14023,8 @@ lvhai.org
 lvhtebook.com
 lvv.ac.uk
 lvv2.com
+lwwcn.buzz
+lwwcn.xyz
 lxqt-project.org
 lxxlxx.com
 lyellcentre.ac.uk
@@ -14075,7 +14115,9 @@ madonna-av.com
 madou.club
 madou.la
 madou.tv
+madouav.one
 madouqu.com
+madouzx.top
 madrau.com
 madshi.net
 madthumbs.com
@@ -14102,13 +14144,13 @@ magnific.com
 mahabodhi.org
 mahjongsoul.com
 maidonanews.jp
+mail-ads.google.com
 mail-archive.com
 mail-carrotquest.io
 mail.com
 mail.ru
 mailchimp.com
 maildns.xyz
-maileoch.com
 mailfence.com
 mailhealth.com
 mailicq.org
@@ -14134,6 +14176,7 @@ makingstartshere.com
 makkahnewspaper.com
 maktoob.com
 malayalamanorama.com
+malayporn.site
 malaysiakini.com
 mallandrinhas.net
 malotogo.ru
@@ -14142,6 +14185,7 @@ mamacitaz.com
 man.ac.uk
 managedmeetingrooms.com
 managedpki.com
+managementcontrolassociation.ac.uk
 manchester-worldwide.ac.uk
 manchester.ac.uk
 manchesterbusinessschool.ac.uk
@@ -14167,6 +14211,7 @@ manhub.com
 manhunt.net
 manhuntdaily.com
 manhwahentai.me
+maniakey.homes
 maniash.com
 manicur4ik.ru
 manjaro.org
@@ -14191,6 +14236,7 @@ manytoon.com
 manyvids.com
 manyvoices.news
 maoeraobjects.ac.uk
+maomiav.one
 map-software.com
 mapbox.com
 mapguide.com
@@ -14217,6 +14263,7 @@ marketexecutive.net
 marketing-info.wildberries.ru
 marketing-nirvana.com
 marketingcloud.com
+marketingplatform.google.com
 marketo.co.uk
 marketo.com
 marketo.net
@@ -14380,7 +14427,6 @@ mathsvideoclubs.ac.uk
 mathtutor.ac.uk
 matichon.co.th
 matome-plus.com
-matome-plus.net
 matrix.ac.uk
 matrix.org
 matrix.to
@@ -14417,6 +14463,7 @@ mbro.ac.uk
 mbs-worldwide.ac.uk
 mbs.ac.uk
 mc.yandex.com
+mc.yandex.ru
 mc.yango.com
 mcafee.com
 mcb.com.mm
@@ -14472,6 +14519,7 @@ me.com
 me.me
 me.ns.ci
 meadjohnson.com
+meadjohnson.com.hk
 meadjohnson.com.tw
 meadjohnson.net
 meansys.com
@@ -14481,6 +14529,7 @@ meccontroller.com
 meddyliwchamgymru.ac.uk
 mede-innovation.ac.uk
 media.org.hk
+mediachinese.com
 mediaclip.jp
 mediafire.com
 mediafreakcity.com
@@ -14499,6 +14548,7 @@ mediumquality.ru
 medone-education.thieme.com
 medow.ru
 medrxiv.org
+medschools.ac.uk
 medway.ac.uk
 medwayacl.ac.uk
 meee.com.tw
@@ -14510,11 +14560,11 @@ meetfasttrack.com
 meetsmartbook.com
 meetup.com
 meforum.org
+mefound.com
 mega.co.nz
 mega.io
 mega.nz
 megaad.nz
-megacamz.com
 megaeth.com
 megafilmporno.com
 megafon.com
@@ -14531,8 +14581,8 @@ megapornpics.com
 megaproxy.com
 megas4.com
 megasrv.de
-megatech-it.ru
 megatitsminka.com
+megogo.net
 meguk.ac.uk
 megurineluka.com
 meguso.com
@@ -14540,6 +14590,7 @@ meijinsen.jp
 meilleurpornos.com
 meitula.net
 meizhong.blog
+meizhong.report
 melon.com
 melon365.com
 melonbooks.co.jp
@@ -14613,6 +14664,10 @@ methnet.ac.uk
 methodsnetwork.ac.uk
 methodsnorthwest.ac.uk
 metib.ru
+metrics.duolingo.com
+metrics.viqeo.tv
+metrika.yandex.com
+metrika.yandex.ru
 metro.co.uk
 metrohk.com.hk
 metropolitana.tokyo
@@ -14661,6 +14716,7 @@ micoach.com
 microad.co.jp
 microad.jp
 microbit.org
+micron.ac.uk
 micronanoflows.ac.uk
 microsimulation.ac.uk
 microsoft-give.com
@@ -14819,6 +14875,7 @@ mindbox.ru
 mindbox.site
 mindbox.so
 mindgeek.com
+mindnode.com
 mindrolling.org
 minecraft.net
 minecraft.wiki
@@ -14835,6 +14892,7 @@ mingkyaa.com
 mingpao.com
 mingpaocanada.com
 mingpaomonthly.com
+mingpaonews.com
 mingpaony.com
 mingpaosf.com
 mingpaotor.com
@@ -14923,6 +14981,7 @@ mini.com.gr
 mini.com.gt
 mini.com.hr
 mini.com.mk
+mini.com.mo
 mini.com.mt
 mini.com.mx
 mini.com.pa
@@ -15034,6 +15093,7 @@ miniso.co
 miniso.co.id
 miniso.com
 miniso.com.es
+miniso.com.gr
 miniso.com.mx
 miniso.com.tr
 miniso.ge
@@ -15122,7 +15182,6 @@ mitbbs.com
 miteam.com
 mitpressjournals.org
 miuipolska.pl
-mixero.com
 mixi.co.jp
 mixi.jp
 mixin.one
@@ -15189,7 +15248,6 @@ mod.io
 modelmediaus.com
 modeloswebcambogota.com
 modelsfreecams.com
-modelsofauthority.ac.uk
 modeltv.com
 modernchinastudies.org
 modernwarships.com
@@ -15205,7 +15263,6 @@ moefuns.co
 moegirl.org
 moeimg.net
 moeli-desu.com
-moemax.net
 moepedia.net
 moeshare.cc
 moex.com
@@ -15256,7 +15313,6 @@ moneta.ru
 money-link.com.tw
 moneydj.com
 moneyhome.biz
-moneynet.com.tw
 moneywithfacebook.com
 mongodb.com
 mongodb.org
@@ -15278,6 +15334,7 @@ moomoo.com
 moomooequity.com
 moomootrustee.com
 moon.fm
+moonbbs.com
 moonbbs.info
 moonbingo.com
 moonshot.ai
@@ -15352,6 +15409,7 @@ movements.org
 moves-export.com
 movidius.com
 movidius.net
+movidius.org
 movie-erog.com
 moviefap.com
 moviepost.com
@@ -15370,23 +15428,21 @@ mozilla.ai
 mozilla.com
 mozilla.cz
 mozilla.de
-mozilla.jp
 mozilla.lt
 mozilla.org
 mozilla.org.uk
 mozilla.pe
 mozilla.pt
-mozilla.ro
 mozillabd.org
 mozillafactory.org
 mozillafoundation.org
 mozillalabs.com
 mozillaquebec.org
-mozillazine.jp
 mozillians.org
 moztw.org
 mp.world
 mp3buscador.com
+mp3ye.eu
 mpese.ac.uk
 mpettis.com
 mpfinance.com
@@ -15418,15 +15474,14 @@ mrpinks.com
 mrporngeek.com
 mrpornlive.com
 mrskin.com
-mrslove.com
 mrssiren.com
 mrtweet.com
+ms.dzen.ru
 ms365surfaceoffer.com
 msa.ac.uk
 mschallenge2018.com
 msdn.com
 msedge.net
-msflj.vip
 msft.info
 msfteducation.ca
 msftstatic.com
@@ -15459,6 +15514,7 @@ mswe1.org
 msys2.org
 mt.co.kr
 mt.lv
+mtalk.google.com
 mtao.fun
 mtec.ac.uk
 mthruf.com
@@ -15479,6 +15535,7 @@ mucinexprofessional.com
 mudfish.net
 muji.com
 muji.com.hk
+muji.eu
 muji.us
 mujikorea.net
 mulheresafoder.com
@@ -15516,11 +15573,13 @@ muvluv-girls-garden.com
 muycerdas.xxx
 muyzorras.com
 muzi.com
+muzi.net
 mvdis.gov.tw
 mvg.jp
 mvideoporno.xxx
 mvk.com
 mvnrepository.com
+mvs-bank.ru
 mwcu00.com
 mwdbank.com
 mwell.ac.uk
@@ -15591,6 +15650,7 @@ myconstructionworld.net
 mydad.info
 mydati.com
 mydirtyhobby.com
+myeasytv.com
 myebay.com
 myeclipseide.com
 myenvy.ru
@@ -15660,7 +15720,6 @@ mymusclevideo.com
 mymusic.net.tw
 mynavi.jp
 mynescol.ac.uk
-mynetav.net
 mynetav.org
 mynike.com
 mynixos.com
@@ -15685,7 +15744,6 @@ mypornhere.com
 myporno.cz
 mypornolab.click
 mypornstarbook.net
-mypornvid.fun
 mypornwap.fun
 myport.ac.uk
 myproseries.com
@@ -15740,9 +15798,9 @@ mzstatic.com
 n0vadesktop.com
 n26.com
 n3ro.lol
+n3ro.net
 n8agrifood.ac.uk
 naacoalition.org
-naaktevrouwenporno.com
 nab.com.au
 nabble.com
 nabtravellercard.com.au
@@ -15791,7 +15849,6 @@ nat.moe
 natado.com
 nataliefiore.com
 natcen.ac.uk
-natcor.ac.uk
 natgeomaps.com
 national-lottery.co.uk
 nationalacademiclibraries.ac.uk
@@ -15886,7 +15943,6 @@ ncs.ac.uk
 ncse.ac.uk
 ncuk.ac.uk
 nda.ac.uk
-nde.de
 ndff.ac.uk
 ndi.org
 ndonline.ac.uk
@@ -15994,6 +16050,7 @@ netskills.ac.uk
 netsolssl.com
 netvideogirls.com
 netvigator.com
+network54.com
 networkedblogs.com
 networktunnel.net
 netxh.blog
@@ -16008,6 +16065,7 @@ new-3lunch.net
 new-adv.ozon.ru
 new-akiba.com
 new-redtube.com
+new.day
 new3dcomics.com
 new96.ca
 newark.ac.uk
@@ -16044,6 +16102,9 @@ newnews.ca
 newpipe.net
 news.co.uk
 news.com.au
+news.livedoor.com
+news.mt.co.kr
+news.ntv.co.jp
 news.seehua.com
 news1.kr
 news100.com.tw
@@ -16059,6 +16120,7 @@ newscorp.com
 newscorpaustralia.com
 newsdetox.ca
 newsdh.com
+newsdig.tbs.co.jp
 newsensations.com
 newsextv.com
 newsexwap.com
@@ -16070,13 +16132,14 @@ newslicensing.co.uk
 newsmart.jp
 newsmax.com
 newsmax.in
-newsmaxtv.com
 newsnowfox.com
 newspeak.cc
+newspicks.com
 newsprestigenetwork.com.au
 newsprinters.co.uk
 newssyndication.com
 newstamago.com
+newstapa.org
 newstarnet.com
 newstatesman.com
 newstimes.com
@@ -16114,9 +16177,10 @@ nextdigital.com.hk
 nextdigital.com.tw
 nextechafrica.net
 nextgenerationcam.com
-nextgenerationcenter.com
 nextjs.org
+nextmag.com.tw
 nextmedia.com.tw
+nextmgz.com
 nexton-net.jp
 nextstepssw.ac.uk
 nextstop.com
@@ -16181,6 +16245,7 @@ nicochannel.jp
 nicolepeters.com
 nicovideo.jp
 niesr.ac.uk
+nifty.com
 night.livedoor.biz
 nightclub.eu
 nightlife141.com
@@ -16192,9 +16257,7 @@ nihr.ac.uk
 nijiclamp.com
 nijidoujin.com
 nijie.info
-nijieronavi.com
 nijimiss.moe
-nijinchu.com
 nijioma.blog
 nijiyome.jp
 nike-air-max.com
@@ -16308,6 +16371,7 @@ nikeshoesmarket.com
 nikeshoesretro.com
 nikeshoeswon.com
 nikeshoponline.com
+nikeshoxsale.com
 nikesku.com
 nikesnowboarding.com
 nikesoccercleats.com
@@ -16390,6 +16454,7 @@ niosii.com
 niosii.net
 nipbank.ru
 nirsoft.net
+nishinippon.co.jp
 nist.gov
 nitter.cc
 nitter.net
@@ -16409,9 +16474,11 @@ njactb.org
 njav.com
 njav.tv
 njavtv.com
+njncscotlandscolleges.ac.uk
 njuice.com
 nkcbank.ru
 nke6.com
+nlfreevpn.com
 nlgs.ac.uk
 nlsexfilmpjes.com
 nlt-media.com
@@ -16474,6 +16541,7 @@ northgrid.ac.uk
 northkent.ac.uk
 northland.ac.uk
 northlindsey.ac.uk
+northumberland.ac.uk
 northumbria.ac.uk
 norton.com
 norvikbank.ru
@@ -16536,11 +16604,13 @@ nptcgroup.ac.uk
 nrc.ac.uk
 nrk.no
 nrn-lcee.ac.uk
+ns-bank.ru
 ns.ci
 ns01.info
 ns01.us
 ns02.biz
 ns02.info
+ns02.us
 ns1.name
 ns2.name
 ns3.name
@@ -16596,6 +16666,7 @@ ntp.ripe.net
 ntp.se
 ntp.time.nl
 ntp.tohoku.ac.jp
+ntp.tut.ac.jp
 ntp.ufe.cz
 ntp0.ntp-servers.net
 ntp0.ring.gr.jp
@@ -16604,6 +16675,7 @@ ntp1.ntp-servers.net
 ntp1.plala.or.jp
 ntp1.ring.gr.jp
 ntp1.time.nl
+ntp1.tohoku.ac.jp
 ntp1.wakwak.com
 ntp2.jst.mfeed.ad.jp
 ntp2.plala.or.jp
@@ -16627,6 +16699,7 @@ nubiles-porn.com
 nubiles.net
 nubileset.com
 nubilesunscripted.com
+nuclearuniversities.ac.uk
 nuddess.com
 nude-pics.org
 nude-share.com
@@ -16644,6 +16717,7 @@ nudelive.com
 nudemilfporn.com
 nudes7.com
 nudespree.com
+nudeteen.org
 nudeteenboys.net
 nudeteenladies.com
 nudevista.best
@@ -16651,6 +16725,7 @@ nudevista.club
 nudevista.com
 nudevista.es
 nudevista.fun
+nudevista.link
 nudevista.net
 nudevista.vip
 nudewifeporn.com
@@ -16742,7 +16817,6 @@ nvidia.eu
 nvidia.fi
 nvidia.fr
 nvidia.in
-nvidia.it
 nvidia.jp
 nvidia.lu
 nvidia.mx
@@ -16760,6 +16834,7 @@ nvtongzhisheng.org
 nwcdtp.ac.uk
 nwcs.ac.uk
 nwhc.ac.uk
+nwrc.ac.uk
 nwslc.ac.uk
 nwspm.ac.uk
 nwssdtp.ac.uk
@@ -16808,6 +16883,7 @@ oakhill.ac.uk
 oaklands.ac.uk
 oakwoodcourt.ac.uk
 oanda.com
+oanencore.com
 oann.com
 oasis.ac.uk
 oasis.io
@@ -16824,6 +16900,7 @@ obutsumania.com
 obutu.com
 obyte.org
 oca.ac.uk
+ocaspro.com
 ocbmwdealers.com
 ochjs.ac.uk
 oclp.hk
@@ -16882,7 +16959,7 @@ ohsesso.com
 ohsexfilm.com
 ohsexotube.com
 oikos.com.tw
-oiktv.com
+oiobbs.com
 ok.me
 ok.ru
 ok.xxx
@@ -16891,6 +16968,7 @@ okayfreedom.com
 okbank.ru
 okcdn.ru
 okcoin.com
+okinawatimes.co.jp
 okiwine.jp
 okkisokuho.com
 okko.sport
@@ -17034,6 +17112,7 @@ ontrac.com
 ood.opsource.net
 ooni.io
 ooni.org
+ootbstudio.co.kr
 ooyala.com
 op.gg
 opac-project.eu
@@ -17070,6 +17149,7 @@ openrec.tv
 openresty.org
 openreview.net
 openrouter.ai
+opensciencelab.ac.uk
 opensciencelaboratory.ac.uk
 opensea.io
 opensource.ac.uk
@@ -17088,6 +17168,7 @@ opensuse.org
 opentech.fund
 opentgc.com
 openthread.io
+opentimetable.jp
 openuniversity.ac.uk
 openurl.ac.uk
 openvino.ai
@@ -17135,6 +17216,7 @@ orgfree.com
 orgyxxxhub.com
 oricon.co.jp
 orient-doll.com
+orientalasianporn.com
 orientaldaily.com.my
 orientalmed.ac.uk
 origin.com
@@ -17157,6 +17239,7 @@ osakamotion.net
 osano.com
 osapublishing.org
 osc.ac.uk
+osfc.ac.uk
 osfoora.com
 osha.gov
 oshiete.ai
@@ -17188,13 +17271,13 @@ otbm.com
 otcbtc.com
 otpbank.ru
 otto.de
+otzo.com
 oubs.ac.uk
 oudoll.com
 ouo.io
 oup.com
 ouplaw.com
 our-notes.jp
-ourhobby.com
 ourjourney.ac.uk
 oursexgames.com
 ourshdtv.com
@@ -17282,9 +17365,9 @@ ozonpartners.by
 ozonrocet.by
 ozonroket.by
 ozonru.co.il
+ozonru.com
 ozonru.eu
 ozonru.me
-ozonsport.ru
 ozonstatus.ru
 ozvoice.org
 ozyoyo.com
@@ -17308,6 +17391,7 @@ paddleapi.com
 page.link
 page2rss.com
 page3.com
+pagead.l.google.com
 pagecdn.com
 pagecdn.io
 pages.dev
@@ -17358,6 +17442,7 @@ pao-pao.net
 paofu.cloud
 paoluz.com
 paoluz.link
+paon.site
 papalah.com
 paper.li
 paperb.us
@@ -17380,6 +17465,7 @@ parsevideo.com
 parsian-bank.com
 parstream.com
 partmaker.com
+partnerad.l.google.com
 partneriaethaberbangor.ac.uk
 partycasino.com
 partylikeits1986.org
@@ -17548,7 +17634,6 @@ paypalprepagata.net
 paypalservice.com
 paypalshopping.com
 paypalshopping.net
-paypalsurvey.com
 paypalx.com
 paypaly.com
 paypass.net
@@ -17590,6 +17675,7 @@ pdetails.com
 pdf.new
 pdfexpert.com
 pdi.ac.uk
+pdncommunity.com
 pdproxy.com
 pds.nasa.gov
 pdst.fm
@@ -17639,6 +17725,7 @@ pearsonclinical.eu
 pearsonclinical.fr
 pearsonclinical.in
 pearsonclinical.nl
+pearsonclinical.no
 pearsonclinical.se
 pearsoncollege.ac.uk
 pearsoncollegelondon.ac.uk
@@ -17666,6 +17753,7 @@ peepholecam.com
 peerj.com
 peerlearning.ac.uk
 pegn.com
+pegn.com.br
 peing.net
 pekingduck.org
 pembs.ac.uk
@@ -17692,6 +17780,8 @@ peoplebookcafe.com
 peoplelikeyou.ac.uk
 peoplenews.tw
 pepabo.com
+perf-events.cloud.unity3d.com
+perf.cloud.unity3d.com
 perfected.ac.uk
 perfectgirls.net
 perfectgonzo.com
@@ -17773,7 +17863,6 @@ picgo.net
 pichunter.com
 picidae.net
 picker.ac.uk
-pickereurope.ac.uk
 pickinguppussy.com
 pickpackapp.com
 picnik.com
@@ -17857,6 +17946,7 @@ pinterest.jp
 pinterest.kr
 pinterest.mx
 pinterest.nl
+pinterest.nz
 pinterest.pe
 pinterest.ph
 pinterest.pt
@@ -17868,6 +17958,7 @@ pinterest.uk
 pinterest.vn
 pinterestmail.com
 pintool.com
+pinview.com.tw
 pipebots.ac.uk
 pipii.tv
 piraattilahti.org
@@ -17885,6 +17976,7 @@ pixanalytics.com
 pixapp.net
 pixar.com
 pixate.com
+pixel.facebook.com
 pixel.rustore.ru
 pixel.yandex.com
 pixeldrain.com
@@ -17948,7 +18040,6 @@ playpornogames.com
 playriftbound.com
 playruneterra.com
 plays.com.tw
-playsexgames.xxx
 playshowtv.com
 playstation.com
 playstationnetwork.com
@@ -17989,8 +18080,10 @@ pnas.org
 po-kaki-to.com
 po18.tw
 po2b.com
+pobeda.page
 pobieramy.top
 pobl-content.com
+pochtabank.ru
 pocketcasts.com
 podbean.com
 podcast.co
@@ -18041,12 +18134,12 @@ polygon.com
 polymarket.com
 polymer-project.org
 polymerhk.com
+polymerproject.org
 polyu.hk
 poms.ac.uk
 pone.ac.uk
 ponyanimalsex.com
 pool.ntp.org
-poolin.com
 poopee-puke.com
 poopeegirls.com
 popai.pro
@@ -18112,6 +18205,7 @@ porncana.com
 porncoil.com
 porncomics.me
 porncomixonline.net
+porncore.net
 porncoven.com
 porncrash.com
 porndabster.com
@@ -18226,7 +18320,6 @@ pornnetworkdeals.com
 pornnut.com
 porno-erotica.com
 porno365.net
-porno365.website
 porno800.com
 pornoaid.com
 pornoamateurlatino.net
@@ -18245,7 +18338,6 @@ pornodanke.com
 pornodoido.com
 pornodrome.tv
 pornoecuadorxxx.com
-pornofiles.ru
 pornofilmlist.com
 pornofint.com
 pornofrog.com
@@ -18280,7 +18372,6 @@ pornoprive.xxx
 pornoreino.com
 pornorips.com
 pornos.live
-pornosex.cam
 pornoslon.me
 pornosphere.com
 pornotime.net
@@ -18291,6 +18382,7 @@ pornotube69.nl
 pornov1080.name
 pornovideoshub.com
 pornovideow.com
+pornoweb.hu
 pornoxo.com
 pornpair.com
 pornpander.com
@@ -18323,7 +18415,6 @@ pornspark.com
 pornstarbyface.com
 pornstreams.tv
 pornstripgames.com
-porntea.com
 porntn.com
 porntop.com
 porntoplinks.com
@@ -18356,6 +18447,7 @@ pornxxxmovies.cc
 pornxxxplace.com
 pornxxxweb.com
 pornyteen.com
+pornzog.com
 pornzone.com
 port.ac.uk
 port25.biz
@@ -18428,6 +18520,7 @@ pramu.ac.uk
 prastitutki.ru
 prcleader.org
 prcm.jp
+prd-lender.cdp.internal.unity3d.com
 pre-bmwgroup.jobs
 predb.me
 premia.ac.uk
@@ -18445,6 +18538,7 @@ presentation.new
 presentationzen.com
 presidencylondoncollege.ac.uk
 president.ir
+president.jp
 presidentlee.tw
 pressria.ru
 prestige-av.com
@@ -18496,6 +18590,7 @@ priovtb.com
 prism-break.org
 prism.ac.uk
 prismic.io
+prismlauncher.org
 prismlive.com
 prisoneralert.com
 pritunl.com
@@ -18539,7 +18634,6 @@ projectvasari.com
 projectvoyeur.com
 promodj.com
 prompthero.com
-proms.ac.uk
 property.com.au
 propertysex.com
 proporn.com
@@ -18548,6 +18642,7 @@ proquest.com
 pros.ee
 prosciana.com
 proseries.com
+prosiben.de
 prospects.ac.uk
 prostoporno.net
 prostores.com
@@ -18594,7 +18689,9 @@ psiphon.ca
 psiphon3.com
 psiphontoday.com
 pskb.com
+pssru.ac.uk
 pstatic.net
+pstorage.space
 psyccareers.com
 pt.im
 ptapjmp.com
@@ -18603,7 +18700,6 @@ ptt.sex
 ptt2.cc
 ptt3.cc
 pttgame.com
-pttvan.org
 ptwxz.com
 pu82.vip
 pub.dev
@@ -18657,6 +18753,7 @@ putinho.net
 putty.org
 puuko.com
 pvt.sexy
+pvubank.com
 pvzgw2.com
 pvzheroes.com
 pwabuilder.com
@@ -18691,6 +18788,7 @@ qanote.com
 qatarescortsvip.com
 qattdh.cc
 qbittorrent.org
+qcmod.xyz
 qctconnect.com
 qeliz.ac.uk
 qgcmz.com
@@ -18700,6 +18798,7 @@ qi-gong.me
 qianbai.tw
 qiandao.today
 qianglie.com
+qiangwaikan.com
 qiangyou.org
 qianmo.tw
 qidian.ca
@@ -18727,6 +18826,7 @@ qooqlevideo.com
 qooza.hk
 qorno.com
 qoru.ac.uk
+qpoe.com
 qporno.xxx
 qprize.com
 qpx.googleflights.net
@@ -18824,6 +18924,8 @@ qxbbs.org
 qz.com
 qzav.tv
 r-project.org
+r.mail.ru
+r0.mail.ru
 r0.mradx.net
 r0.ru
 r01.ru
@@ -18842,6 +18944,7 @@ rac.ac.uk
 racc.ac.uk
 rad-sat.ac.uk
 rada.ac.uk
+radar.imgsmail.ru
 radgametools.com
 radian6.com
 radicalparty.org
@@ -18849,7 +18952,6 @@ radiko.jp
 radio-canada.ca
 radio-en-ligne.fr
 radio.co
-radio.garden
 radioaustralia.net.au
 radiofarda.com
 radioglobo.com.br
@@ -18890,7 +18992,9 @@ ramon.cash
 ramon.money
 randyblue.com
 rangzen.com
+rangzen.net
 rangzen.org
+ranxiang.com
 rapbull.net
 rapefilms.net
 rapetube.me
@@ -18901,6 +19005,7 @@ rapidmoviez.com
 rapidprototyping-cadcam.com
 rapidssl.com
 rarbg.is
+rarbg.to
 rarbgaccess.org
 rarbgaccessed.org
 rarbgget.org
@@ -18911,7 +19016,6 @@ rarbgproxy.org
 rarbgprx.org
 rarbgto.org
 rarbgunblock.com
-rarbgunblock.org
 rarbgunblocked.org
 rarbgway.org
 ras.ac.uk
@@ -18925,6 +19029,7 @@ rationalwiki.org
 rau.ac.uk
 rave.ac.uk
 ravensbourne.ac.uk
+ravensbourneuniversitylondon.ac.uk
 ravensoftware.com
 ravm.tv
 raw.githack.com
@@ -18967,6 +19072,7 @@ rcem.ac.uk
 rcinet.ca
 rcl.ac.uk
 rcm.ac.uk
+rcnde.ac.uk
 rcoa.ac.uk
 rcophth.ac.uk
 rcp.ac.uk
@@ -19006,7 +19112,6 @@ read01.com
 read100.com
 readdle.com
 readerswivesonline.com
-reading-college.ac.uk
 reading.ac.uk
 readingosi.ac.uk
 readmoo.com
@@ -19020,6 +19125,7 @@ real-mature-porn.com
 realamericanstories.com
 realamericanstories.info
 realamericanstories.net
+realamericanstories.org
 realamericanstories.tv
 realcaledonian.ac.uk
 realclear.com
@@ -19056,6 +19162,7 @@ realmilwaukeenow.com
 realpeople-realprojects.com
 realpeoplerealprojects.com
 realpornclip.com
+realraptalk.com
 realsexdoll.com
 realsexpass.com
 realsound.jp
@@ -19144,6 +19251,7 @@ reg.cloud
 reg.com
 reg.ru
 regener8.ac.uk
+regentcollegelondon.ac.uk
 regents-tc.ac.uk
 regents.ac.uk
 regex101.com
@@ -19156,6 +19264,7 @@ reidkerr.ac.uk
 reigate.ac.uk
 reimu.net
 reklama.mail.ru
+relap.mail.ru
 relateiq.com
 relaxbbs.com
 relay.com.tw
@@ -19238,7 +19347,6 @@ revver.com
 rewind.ac.uk
 rewrite-anime.tv
 rexcha.com
-rexxx.org
 rf-sim-mobile.ru
 rfa.org
 rfachina.com
@@ -19255,6 +19363,7 @@ rhees.ac.uk
 rhodeislandbmw.com
 rhul.ac.uk
 ria.ru
+richardtaunton.ac.uk
 richardwilsononline.ac.uk
 richmond.ac.uk
 richmondbusinessschool.ac.uk
@@ -19287,6 +19396,7 @@ riversidemusiccollege.ac.uk
 rivic.ac.uk
 rixcloud.com
 rk.com
+rluk.ac.uk
 rm2029.com
 rma.ac.uk
 rmbl.ws
@@ -19324,6 +19434,7 @@ roblox.ph
 roblox.pt
 roblox.qq.com
 roblox.sk
+roblox.tv
 roblox.uk
 roblox.us
 robobat.com
@@ -19374,6 +19485,7 @@ rosbank-auto.ru
 rosbank-capital.ru
 rosbank-leasing.ru
 rosbank.ru
+rosdorbank.ru
 rosechina.net
 rosemarydoll.com
 rosemount.ac.uk
@@ -19391,6 +19503,7 @@ roughman.net
 roundtable.ac.uk
 roushuwo.com
 routerboard.com
+routesintolanguages.ac.uk
 routledgehandbooks.com
 rowblocks.com
 rowblox.com
@@ -19460,6 +19573,7 @@ rtde.agency
 rtde.expert
 rtde.info
 rtde.life
+rtde.live
 rtde.me
 rtde.media
 rtde.online
@@ -19481,19 +19595,21 @@ rteam.tech
 rtenafrique.tv
 rtenfrancais.tv
 rtenfrance.tv
+rtespanol.com
 rtfestival.ru
 rtfrance.tv
 rthk.hk
 rthk.org.hk
 rtings.com
 rtnewsde.com
+rtnewsde.online
 rtnewsde.pro
 rtnewsde.site
 rtnewsde.tech
+rtnewsru.com
 rtrunews.com
 rts.ch
 rttv.ru
-rtxv.ru
 ru.ccb.com
 rua-project.ac.uk
 ruanyifeng.com
@@ -19529,7 +19645,6 @@ rupress.org
 ruptly.agency
 ruptly.video
 rurtnews.com
-ruru.ac.uk
 rusfinance.ru
 rusfinancebank.ru
 rushbee.com
@@ -19590,7 +19705,6 @@ sabuibo.net
 sacduc.com
 sacks.com
 sacom.hk
-sacredhentai.com
 sadistic-v.com
 sadpanda.us
 sae.org
@@ -19604,7 +19718,6 @@ safepal.com
 safepodnetwork.ac.uk
 safervpn.com
 safetycli.com
-sagabank.co.jp
 sage-observability.tech
 sagepub.com
 sagernet.org
@@ -19634,6 +19747,7 @@ saltash.ac.uk
 salvation.org.hk
 samair.ru
 sambaporno.com
+sambhota.org
 samebags.com
 sams.ac.uk
 samsung.com
@@ -19669,6 +19783,7 @@ sankakucomplex.com
 sankei-ad-info.com
 sankei-ad.net
 sankei-books.co.jp
+sankei-call.jp
 sankei-digital.co.jp
 sankei-eiga.co.jp
 sankei-kaihatsu.co.jp
@@ -19682,7 +19797,10 @@ sankeishop.jp
 sanmin.com.tw
 sans.edu
 sanspo.com
+sanvaras.com
+sanwapub.com
 saoni91.xyz
+saonia.xyz
 sapc.ac.uk
 sapikachu.net
 sapphicerotica.com
@@ -19736,6 +19854,7 @@ sbux.com.my
 sbuxcard.com
 sc-static.net
 sc.com
+sca-tolo.info
 scala-lang.org
 scala-sbt.org
 scaleflex.com
@@ -19758,6 +19877,8 @@ scatvids.club
 scatville.com
 scb.ru
 sccb.ac.uk
+sccjr.ac.uk
+scde.ac.uk
 scea.com
 scene7.com
 scenesource.me
@@ -19823,6 +19944,7 @@ scoreuniverse.com
 scorevideos.com
 scotcatproject.ac.uk
 scotchem.ac.uk
+scotcol.ac.uk
 scotgem.ac.uk
 scotlandscolleges.ac.uk
 scotssyntaxatlas.ac.uk
@@ -19842,6 +19964,7 @@ scrambledmessages.ac.uk
 scran.ac.uk
 screenacademyscotland.ac.uk
 screenfilmschool.ac.uk
+screens-lab.jp
 screenspace.ac.uk
 screenwisetrends.com
 screenwisetrendspanel.com
@@ -19852,6 +19975,7 @@ scriptspot.com
 scrolller.com
 scurl.ac.uk
 scva.ac.uk
+scvs.ac.uk
 sda.ac.uk
 sdcountybmw.com
 sdeo.ac.uk
@@ -19874,7 +19998,6 @@ search25.ac.uk
 searchgpt.com
 searchlightpictures.com
 searchtruth.com
-seasidestory.tokyo
 seatguru.com
 seattlefdc.com
 seattlespheres.com
@@ -19910,7 +20033,6 @@ seemyporn.com
 seesmic.com
 seeurlpcl.com
 seevic-college.ac.uk
-seevpn.com
 seezone.net
 sego8.cc
 sego8.co
@@ -19930,19 +20052,19 @@ selectanescort.com
 selectel.academy
 selectel.blog
 selectel.com
-selectel.dev
 selectel.io
 selectel.live
 selectel.ru
+selectelix.ru
 selectelpro.ru
 selectyourgame.com
 selfloversworld.com
 selkombank.ru
 sellercommunity.com
 semanticscholar.org
-sena.co.kr
 senatehouselibrary.ac.uk
 sendsmtp.com
+sendspace.com
 sendvid.com
 seneporno.com
 seniortgp.com
@@ -20092,7 +20214,6 @@ sexpornpictures.com
 sexpornvideoasian.com
 sexsaoy.com
 sexsex1.com
-sexsiam.com
 sexsim.com
 sexsimulator.com
 sexsiteinc.com
@@ -20140,8 +20261,9 @@ sexyandfunny.com
 sexyavenue.com
 sexybabesz.com
 sexycandidgirls.com
+sexyculo.com
 sexyfeet.tv
-sexyfucking.ru
+sexyfuckgames.com
 sexygirlfriendtube.com
 sexygirlspics.com
 sexyhomewives.com
@@ -20150,7 +20272,6 @@ sexykittenporn.com
 sexypornpictures.org
 sexyseeker.com
 sexysexdoll.com
-sexysites.com.ph
 sexytuber.com
 sexzy4.com
 sf.net
@@ -20168,14 +20289,17 @@ sg.weibo.com
 sg1lib.org
 sgeulnagaidhlig.ac.uk
 sghms.ac.uk
+sgiliaith.ac.uk
 sgp.file.myqcloud.com
 sgp1.fun
 sgpe.ac.uk
 sgqt0j.launches.appsflyersdk.com
 sgr.com.br
+sgsah.ac.uk
 sgscol.ac.uk
 sgspe.de
 sgsss.ac.uk
+sgul.ac.uk
 sgwritings.com
 sgzhan.com
 shadbase.com
@@ -20189,6 +20313,7 @@ shadowslaves.com
 shadowsocks.be
 shadowsocks.com
 shadowsocks.com.hk
+shadowsocks.nl
 shadowsocks.nu
 shadowsocks.org
 shadowverse-evolve.com
@@ -20203,6 +20328,7 @@ shameless.com
 shanghainationalparty.com
 shaparak.ir
 shapelcounset.xyz
+shapeservices.com
 share-videos.se
 share.america.gov
 sharebee.com
@@ -20213,6 +20339,7 @@ sharefile.com
 sharepoint.com
 sharepointonline.com
 sharethis.com
+sharif.edu
 sharif.ir
 sharizelvideos.com
 sharks-lagoon.fr
@@ -20226,6 +20353,7 @@ shazam.com
 shc.ac.uk
 shedevrum.ai
 shedevrum.com
+shedevrum.ru
 sheet.new
 sheets.new
 shef.ac.uk
@@ -20259,6 +20387,7 @@ shenyun.org
 shenyuncreations.com
 shenyunperformingarts.org
 shenyunshop.com
+shenzhoufilm.com
 shenzhouzhengdao.org
 sheppeycollege.ac.uk
 shequdaohang.com
@@ -20291,6 +20420,7 @@ shooshtime.com
 shop-pro.jp
 shop-rt.com
 shop.app
+shop2000.com.tw
 shopadidas.ca
 shopadidas.com
 shopalienware.com
@@ -20342,6 +20472,9 @@ showwe.tw
 showybeauty.com
 shp.ee
 shrewsbury.ac.uk
+shu.ac.uk
+shuangmawei.xyz
+shufflesex.com
 shuminavi.net
 shutterstock.com
 shuttleworth.ac.uk
@@ -20407,6 +20540,7 @@ simsquad.com
 simulationsquad.com
 sina.com.hk
 sina.com.tw
+sinabank.ir
 sinapse.ac.uk
 sinara.ru
 sinchew.com.my
@@ -20439,12 +20573,14 @@ sipriyearbook.org
 sirenxxxstudios.com
 siri.com
 sirm.ac.uk
+sis.la
 sis.xxx
 sis001.com
 sis001.us
 sisisl.com
 sislovesme.com
 sissy-university.com
+sissy.eu.org
 sissy.game
 sissyporncrossdresser.com
 site.com
@@ -20462,7 +20598,6 @@ six-degrees.io
 six9dy.pw
 sixte.st
 sjcollect.com
-sjd.ac.uk
 sjr.ac.uk
 skate2.com
 skebetter.com
@@ -20507,14 +20642,17 @@ slack.com
 slackb.com
 slackcertified.com
 slackdemo.com
+slacker.com
 slackhq.com
 slashdot.org
 slashine.onl
+slavbank.ru
 slavicstar.com
 slayed.com
 slaytizle.com
 slbank.ru
 slc.ac.uk
+slc.tl
 slcollege.ac.uk
 slcs.ac.uk
 sldo.ac.uk
@@ -20534,6 +20672,7 @@ slinginternational.com
 slinkset.com
 slobodnaevropa.mk
 slotbitches.com
+slownews.com
 slsa.ac.uk
 slss.ac.uk
 slt-cdt.ac.uk
@@ -20541,7 +20680,6 @@ slutdump.com
 slutload.com
 sluts.xyz
 slyip.com
-slyip.net
 sm-miracle.com
 sm.ms
 sm3ha.ru
@@ -20558,6 +20696,7 @@ smartdnsproxy.com
 smartedge.info
 smarthide.com
 smartline.com.au
+smartnews.com
 smartone.com
 smartoneholdings.com
 smartonerobotics.com
@@ -20583,6 +20722,7 @@ smplace.com
 smpte.org
 smstc.ac.uk
 smtb.jp
+smuc.ac.uk
 smucb.ac.uk
 smutcam.com
 smutcams.com
@@ -20608,6 +20748,7 @@ snjulebu.com
 snk-corp.co.jp
 snkesports.com
 snmc.io
+snow.me
 snowcorp.com
 snowlionpub.com
 snowmiku.com
@@ -20628,6 +20769,7 @@ socialblade.com
 socialkam.com
 socialmediagirls.com
 societycentral.ac.uk
+societyofjewelleryhistorians.ac.uk
 societyoflegalscholars.ac.uk
 socium-bank.ru
 socks-proxy.net
@@ -20655,6 +20797,7 @@ sogrady.me
 soh.tw
 sohcradio.com
 sohfrance.org
+soifind.com
 soillse.ac.uk
 soirt4.fun
 sokamonline.com
@@ -20691,6 +20834,7 @@ sony-semicon.com
 sony.at
 sony.ba
 sony.be
+sony.bg
 sony.ca
 sony.ch
 sony.cl
@@ -20707,7 +20851,6 @@ sony.com.ar
 sony.com.au
 sony.com.bo
 sony.com.br
-sony.com.co
 sony.com.do
 sony.com.ec
 sony.com.gt
@@ -20880,7 +21023,6 @@ speedtestbb.hk.chinamobile.com
 spencertipping.com
 spendee.com
 spermyporn.com
-spero.ac.uk
 speybay.com
 spice.ac.uk
 spicebar.de
@@ -20899,10 +21041,10 @@ spinesurgeons.ac.uk
 spiritclubs.com
 spiritofecstasy.com
 spiritstudios.ac.uk
-spitfire.ac.uk
 spizoo.com
 splatoon2tournament.com
 splunk.com
+spokenword.ac.uk
 sponichi.co.jp
 spore.com
 sportmail.ru
@@ -20969,8 +21111,10 @@ srip.ac.uk
 sroc.ac.uk
 srpe.ac.uk
 srtcdn.net
+sruc.ac.uk
 srwwu.uno
 ss-link.com
+ss2.us
 ss7.app
 ssa.gov
 ssb.msk.ru
@@ -21049,6 +21193,7 @@ star-brasil.com
 star-conflict.com
 star-latam.com
 starbucks-stars.com
+starbucks.ad
 starbucks.at
 starbucks.be
 starbucks.bg
@@ -21147,6 +21292,7 @@ static.fun
 statically.io
 statistics.ac.uk
 stats.avito.ru
+stats.dahlmessenger.com
 stats.rustore.ru
 stats.telega.info
 stats.vk-portal.net
@@ -21187,6 +21333,7 @@ steampeek.hu
 steampowered.com
 steamunlocked.net
 steamygamer.com
+steel-storm.com
 steelbrick.com
 steemit.com
 steemitwallet.com
@@ -21262,11 +21409,12 @@ streamingdisney.net
 streamingporn.xyz
 streamingthe.net
 streamlatina.com
+streamsex.com
 streema.com
+streetmeatasia.com
 streetvoice.com
 strepsils.at
 strepsils.ch
-strepsils.co.kr
 strepsils.co.nz
 strepsils.co.za
 strepsils.com.ar
@@ -21306,6 +21454,7 @@ stripparadise.com
 stripselector.com
 stripskunk.com
 strode-college.ac.uk
+strodes.ac.uk
 strongboxsafe.com
 strongvpn.com
 strongwindpress.com
@@ -21369,12 +21518,13 @@ sun1911.com
 sunbingo.co.uk
 sund.ac.uk
 sundayguardianlive.com
+sunderland.ac.uk
 sunderlandcollege.ac.uk
+sunderlandsixthform.ac.uk
 suno.ai
 suno.com
 sunporno.com
 sunskyforum.com
-sunta.com.tw
 sunvpn.net
 supa.ac.uk
 supadou.blogism.jp
@@ -21409,6 +21559,7 @@ support-uber.com
 supportfacebook.com
 supr.cl
 supremecourt.gov
+suprememastertv.com
 sureporn.com
 surface.com
 surfeasy.com
@@ -21421,6 +21572,7 @@ surrey.ac.uk
 surreyadultlearning.ac.uk
 suruga-ya.com
 suruga-ya.jp
+surveynet.ac.uk
 suschem-nottingham-cdt.ac.uk
 sushi.com
 sushi.ski
@@ -21463,6 +21615,7 @@ swapsmut.com
 swapspace.co
 sway-cdn.com
 sway.com
+swbio.ac.uk
 swc.ac.uk
 swdtp.ac.uk
 sweb.ru
@@ -21473,6 +21626,7 @@ sweetsext.com
 sweetsinner.com
 swegold.com
 sweltec.ac.uk
+swentr.site
 swift.org
 swiftbank.info
 swiftbank.us
@@ -21515,6 +21669,7 @@ swrac.ac.uk
 swtor.com
 swtor.net
 sww-ahdtp.ac.uk
+swwcte.ac.uk
 swwhep.ac.uk
 sxarab.top
 sxshentai.com
@@ -21551,6 +21706,7 @@ t-g.com
 t-human.ru
 t-investlab.ru
 t-j.ru
+t-mus.ac.uk
 t-ofp.ru
 t-splines.com
 t-stekovka.ru
@@ -21583,7 +21739,6 @@ taconet.com.tw
 taedp.org.tw
 tafm.org
 tagapie.com.tw
-tagbank.ru
 tagwalk.com
 tahr.org.tw
 taiav.com
@@ -21603,12 +21758,12 @@ taiwanembassy.org
 taiwanhot.net
 taiwanjustice.com
 taiwanjustice.net
-taiwannation.com
 taiwannation.com.tw
 taiwanncf.org.tw
 taiwannews.com.tw
 taiwanonline.cc
 taiwansex.tw
+taiwantimes.com.tw
 taiwantoday.tw
 taiwantp.net
 taiwantt.org.tw
@@ -21632,8 +21787,8 @@ talkinghealthmatters.ac.uk
 talkingkotlin.com
 talkonly.net
 talksport.com
+tameside.ac.uk
 tampabay.com
-tampermonkey.net
 tamtam.chat
 tanc.org
 tandberg-china.com
@@ -21663,8 +21818,11 @@ tarantoolplus.ru
 tardigrade.io
 tarf-lcv.ac.uk
 target.com
+target.my.com
 target.vk.com
+target.vk.ru
 tarkov.com
+taronews.tw
 tarr.uspto.gov
 tasc.ac.uk
 tasexy.com
@@ -21679,8 +21837,6 @@ tavi-port.ac.uk
 tavistockandportman.ac.uk
 taweet.com
 tawny-peaks.com
-taxel.media
-taxi69.com
 taxidrivermovie.com
 tay.ac.uk
 taylorandfrancis.com
@@ -21689,7 +21845,6 @@ tb.pro
 tb.ru
 tbank-online.com
 tbank.ru
-tbcollege.org
 tbi.org.hk
 tbib.org
 tbjyt.org
@@ -21720,7 +21875,6 @@ tdev.by
 tdm.com.mo
 tdotp.ac.uk
 teacherfucksteens.com
-teachingaccessibility.ac.uk
 teachingshakespeare.ac.uk
 teachmyass.com
 teachparentstech.org
@@ -21808,6 +21962,7 @@ telegram.space
 telegraph.co.uk
 telekom.com
 telekom.de
+telemetry.microsoft.com
 telemundo.com
 telephony.goog
 telerik.com
@@ -21855,7 +22010,6 @@ tesla.com
 tesla.services
 teslaenergy.services
 teslamotors.com
-test-ipv6.alpinedc.ch
 test-ipv6.arauc.br
 test-ipv6.carnet.hr
 test-ipv6.cl
@@ -21877,6 +22031,8 @@ testonfox.com
 tetrika-school.ru
 tettediferro.it
 tew.org
+tex-talk.net
+textminingcentre.ac.uk
 textnow.com
 textnow.me
 texttobuy.org
@@ -21903,8 +22059,10 @@ thai69.com
 thaichix.com
 thaicn.com
 thaicuties.com
+thaiexaminer.com
 thaigirls.net
-thamesvalleytraining.ac.uk
+thaipbsworld.com
+thaipublica.org
 thanksloyalty.com
 thawte.com
 thawte.de
@@ -21975,7 +22133,6 @@ thegay.com
 thegayoffice.com
 thegeorgiascene.com
 thegithubshop.com
-thegly.com
 thegooglestore.com
 theguardian.com
 thehabibshow.com
@@ -22022,14 +22179,12 @@ thepornarea.com
 thepornbest.com
 thepornbin.com
 thepornblender.com
-theporndude.cc
 theporndude.com
 theporndude.vip
 thepornguy.org
 thepornlinks.com
 thepornlist.com
 thepornlist.net
-thepornlistdude.com
 thepornmap.com
 thepornscat.com
 theporntoplist.com
@@ -22061,7 +22216,6 @@ thesundaytimes.co.uk
 thetatoken.org
 thethothub.com
 thetibetcenter.org
-thetibetconnection.org
 thetibetmuseum.org
 thetibetpost.com
 thetimes.co.uk
@@ -22114,6 +22268,7 @@ thisvidscat.net
 thlib.org
 thomasbernhard.org
 thomashpc.ac.uk
+thomasway.ac.uk
 thomroth.ac.uk
 thomsonreuters.ca
 thomsonreuters.co.jp
@@ -22172,7 +22327,6 @@ tibet-foundation.org
 tibet-house-trust.co.uk
 tibet-info.net
 tibet-initiative.de
-tibet-munich.de
 tibet.at
 tibet.ca
 tibet.com
@@ -22263,6 +22417,7 @@ tiktok.com
 tiktokglobalshopv.com
 tiktokshop.com
 tiktokv.com
+tiktokv.com.edgekey.net
 tilda.cc
 tilda.ru
 tilda.ws
@@ -22342,11 +22497,9 @@ tmiaf.ru
 tmimgcdn.com
 tmn.ac.uk
 tmpp.org
-tmsnrt.rs
 tnaflix.com
 tnatryouts.com
 tnp.org
-to-porno.com
 tochka-tech.com
 tochka.com
 todoist.com
@@ -22361,6 +22514,7 @@ tokenlon.im
 tokenplus.app
 tokyo-247.com
 tokyo-hot.com
+tokyo-np.co.jp
 tokyo-porn-tube.com
 tokyo-sports.co.jp
 tokyo-tosho.net
@@ -22389,9 +22543,11 @@ tonyyan.net
 toodoc.com
 toolforge.org
 toolmaking-cadcam.com
+toomadporn.pro
 toon-3d.com
 toonel.net
 toonsexblog.com
+top-fwz1.mail.ru
 top-staging.mail.ru
 top100sexgames.com
 top10vpn.com
@@ -22407,7 +22563,6 @@ topchats.com
 topchineseporn.com
 topcoder.com
 topcuckolds.com
-toperoticartsites.com
 topescort.nl
 topescortbabes.com
 topexhib.net
@@ -22480,7 +22635,6 @@ toy-cadcam.com
 toy-people.com
 toycadcam.com
 toyota-bank.ru
-toypark.in
 toythieves.com
 toytractorshow.com
 tparents.org
@@ -22491,8 +22645,11 @@ tpornstars.com
 tr.com
 trac.ac.uk
 trace-flow.ru
+tracfone.com
 tracingnetworks.ac.uk
+tracker-api.my.com
 tracker.gg
+tracker.my.com
 tracker.network
 tradeup.com
 tradingview.com
@@ -22517,6 +22674,7 @@ translatetheweb.com
 translatewiki.net
 translatewiki.org
 translomatic.foxfortmobile.com
+transnationalmodernlanguages.ac.uk
 transparency.org
 transpornsites.com
 transstroybank.ru
@@ -22553,6 +22711,7 @@ treyarch.com
 trezor.io
 tri-london.ac.uk
 tribler.org
+trickip.net
 tricky-topics-guide.ac.uk
 trikepatrol.com
 trilt.ac.uk
@@ -22591,6 +22750,7 @@ trunest.com
 truro-penwith.ac.uk
 trust-provider.com
 trustarc.com
+trustcor.ca
 trustcor.com
 trusted-dwg.com
 trusteddwg.com
@@ -22603,7 +22763,6 @@ truveo.com
 truyen-hentai.com
 truyen-hentai.ru
 truyenhentai.xyz
-truyenkk1.com
 try.rw
 tryai.dev
 tryboobs.com
@@ -22619,6 +22778,7 @@ tryst.link
 ts.la
 ts.net
 tsbnk.ru
+tsctv.net
 tsd.ac.uk
 tsdr.uspto.gov
 tsemtulku.com
@@ -22627,11 +22787,9 @@ tsmodelstube.com
 tspline.com
 tsplines.com
 tsquare.tv
-tsthai.com
 tsu.org.tw
 tsumino.com
 tsunagarumon.com
-tsundora.com
 tsyum.com
 tt-rss.org
 tt1069.com
@@ -22658,7 +22816,6 @@ tubebdsm.com
 tubecaptain.com
 tubecop.com
 tubecup.com
-tubedna.com
 tubedupe.com
 tubeenema.com
 tubegalore.com
@@ -22713,6 +22870,7 @@ tunein.com
 tunein.streamguys1.com
 tunnelbear.com
 tunnelblick.net
+tunnelr.com
 tunsafe.com
 tuo8.cc
 turansam.org
@@ -22815,6 +22973,7 @@ twimbow.com
 twimg.co
 twimg.org
 twin-research.ac.uk
+twindexx.com
 twinkspornos.com
 twinkybf.com
 twinmotion.com
@@ -22841,6 +23000,7 @@ twitter.com
 twitter.jp
 twitter4j.org
 twittercommunity.com
+twittercounter.com
 twitterfeed.com
 twitterflightschool.com
 twittergadget.com
@@ -22868,6 +23028,7 @@ twtrland.com
 twttr.com
 tx.me
 tx5254.com
+txbiz.tv-tokyo.co.jp
 txvia.com
 txvlog.com
 txxx.com
@@ -22976,6 +23137,7 @@ ucozmedia.ru
 ucoztemplates.com
 ucp.ac.uk
 ucq.ac.uk
+ucreaseheath.ac.uk
 ucreative.ac.uk
 ucs.ac.uk
 ucsd.ac.uk
@@ -23017,13 +23179,13 @@ uighurbiz.net
 uiporn.com
 uisp.com
 ujapanesesex.com
-ujizzcn.com
 uk-cdi.ac.uk
 uk-exhibitionist.com
 uk-imr.ac.uk
 uk.to
 ukadia.ac.uk
 ukandeu.ac.uk
+ukarc.ac.uk
 ukbiobank.ac.uk
 ukc.ac.uk
 ukcasa.ac.uk
@@ -23048,7 +23210,6 @@ ukit.ai
 ukit.com
 ukit.group
 ukit.me
-uklibrariesplus.ac.uk
 ukmed.ac.uk
 ukmhr.ac.uk
 ukmsn.ac.uk
@@ -23058,6 +23219,7 @@ ukorea.ac.uk
 ukoz.ru
 ukpmc.ac.uk
 ukpmcplus.ac.uk
+ukqcd.ac.uk
 ukraina.ru
 ukresearchandinnovation.ac.uk
 ukri.ac.uk
@@ -23071,6 +23233,7 @@ ukwhoswho.com
 ulcc.ac.uk
 ulifestyle.com.hk
 ulike.net
+ulster.ac.uk
 ultimaforever.com
 ultimaonline.com
 ultradonkey.com
@@ -23087,9 +23250,9 @@ umass.edu
 umbrella.com
 umds.ac.uk
 umich.edu
+umis.ac.uk
 ums.ac.uk
 umschool.net
-umsoplaneta.com
 umsoplaneta.com.br
 un.org
 unblock-us.com
@@ -23129,6 +23292,7 @@ uniswap.org
 united.ru
 unity.com
 unity3d.com
+unityads.unity3d.com
 universalbeijingresort.com
 universalhorrorunleashed.com
 universalkidsresort.com
@@ -23149,6 +23313,7 @@ universitiesuk.ac.uk
 universitieswm.ac.uk
 university-alliance.ac.uk
 university-of-cambridge.ac.uk
+universityacademy92.ac.uk
 universitycentresouthend.ac.uk
 universitycentrethurrock.ac.uk
 universitychairs.ac.uk
@@ -23199,7 +23364,6 @@ uploaded.to
 uploader.jp
 uploadstation.com
 uplust.com
-uplynk.com
 upmedia.mg
 upornia.com
 uporno.xxx
@@ -23211,12 +23375,10 @@ upwork.com
 ur7s.com
 ura-akiba.jp
 uraban.me
-uralfd.ru
 uralprombank.ru
 uralsib.ru
 urasma.com
 urbanairship.com
-urbanbigdatacentre.ac.uk
 urbandictionary.com
 urbanfloodresilience.ac.uk
 urbanflows.ac.uk
@@ -23301,6 +23463,7 @@ uwpcommunitytoolkit.com
 uws.ac.uk
 uwtsd.ac.uk
 uwtsdlondon.ac.uk
+uxbridge.ac.uk
 uxbridgecollege.ac.uk
 uxthemes.com
 uyghur-j.org
@@ -23318,6 +23481,7 @@ v-av.com
 v-has.com
 v-resort.ac.uk
 v.gd
+v.ps
 v.recipes
 v0.app
 v0.com
@@ -23334,6 +23498,7 @@ v8.dev
 v8project.org
 vads.ac.uk
 vagabundasdoorkut.net
+vagina.nl
 vaginacontest.com
 vaginapics.pro
 vagrantcloud.com
@@ -23350,8 +23515,6 @@ value-server.com
 valuegb.com
 valvesoftware.com
 vam.ac.uk
-vamo.com
-vamsas.ac.uk
 vamzakaz.ru
 van001.com
 van698.com
@@ -23382,6 +23545,7 @@ vanish.dk
 vanish.es
 vanish.fi
 vanish.fr
+vanish.hu
 vanish.ie
 vanish.it
 vanish.nl
@@ -23488,6 +23652,7 @@ venmo.net
 venmo.org
 venturebeat.com
 ventureswell.com
+veoh.com
 veporn.com
 veporno.net
 vercel-dns.com
@@ -23497,6 +23662,7 @@ vercel.blog
 vercel.com
 vercel.dev
 vercel.events
+vercel.link
 vercel.live
 vercel.pub
 vercel.sh
@@ -23552,6 +23718,7 @@ vern.cc
 verpeliculasporno.gratis
 versavpn.com
 versly.com
+vervesex.com
 verybs.com
 verygoodnike.com
 veryladyboy.com
@@ -23560,6 +23727,7 @@ vetnetlln.ac.uk
 vetschoolscouncil.ac.uk
 vetvaccnet.ac.uk
 vevo.com
+vezet.ru
 vfabric.net
 vfbank.ru
 vfsco.at
@@ -23571,12 +23739,12 @@ vfsco.cl
 vfsco.co.uk
 vfsco.co.za
 vfsco.com
+vfsco.com.au
 vfsco.com.br
 vfsco.com.tr
 vfsco.cz
 vfsco.de
 vfsco.dk
-vfsco.ee
 vfsco.es
 vfsco.fi
 vfsco.fr
@@ -23593,13 +23761,13 @@ vfsco.no
 vfsco.pe
 vfsco.pl
 vfsco.ro
-vfsco.se
 vfsco.us
 vfsforgit.com
 vfsforgit.org
 vft.com.tw
 vgg8.com
 vhx.tv
+via0.com
 viacbs.com
 viacom.com
 viacomcbs.com
@@ -23639,7 +23807,6 @@ videosection.com
 videoshorny.com
 videoskaseros.com
 videosmadeathome.com
-videosporno.com.br
 videosporno.life
 videostravestis.xxx
 videoxxxporn.biz
@@ -23648,6 +23815,7 @@ vidown.com
 vidspornoduro.com
 viet.sex
 viet69.dev
+viet69.link
 viet69.news
 vietdaikynguyen.com
 viewerswives.net
@@ -23834,6 +24002,7 @@ visionnaires.ac.uk
 visiontimes.com
 visiontimes.de
 visiontimes.fr
+visiontimes.it
 visiontimesjp.com
 visor.sberbank.ru
 visual-arts.jp
@@ -23845,7 +24014,6 @@ visualstudio.eu
 visualstudio.net
 vitae.ac.uk
 vital247.org
-vitukali.com
 viu.com
 viu.tv
 vivahentai4u.net
@@ -23861,20 +24029,17 @@ vjav.com
 vjmedia.com.hk
 vk-apps.com
 vk-apps.ru
-vk-portal.net
 vk-records.ru
 vk-stadium.ru
 vk.cc
 vk.com
 vk.company
-vk.design
 vk.link
 vk.me
 vk.ru
 vk.team
 vkcdnservice.com
 vkclips.app
-vkcloud-static.kz
 vkcloud-static.ru
 vkcloud.kz
 vkfest.ru
@@ -23882,13 +24047,11 @@ vkgo.app
 vklive.app
 vkmessenger.app
 vkmessenger.com
-vkontakte.com
 vkontakte.ru
 vkpay.app
 vkpay.com
 vkpay.io
 vkpay.ru
-vkplay-arena.ru
 vkplay.live
 vkplay.ru
 vkuser.net
@@ -23898,10 +24061,12 @@ vkuseraudio.ru
 vkusercdn.ru
 vkuserlive.net
 vkuserphoto.ru
+vkuservideo.com
 vkuservideo.net
 vkuservideo.ru
 vkvideo.ru
 vkworkspace.kz
+vlb100.ru
 vlbb.ru
 vllcs.org
 vmailru.net
@@ -23919,6 +24084,7 @@ vmwarecertificationvideos.com
 vmwarecloud.com
 vmwaredemandcenter.com
 vmwareemeablog.com
+vmwaregrid.com
 vmwarelearning.com
 vmwareusergroupstore.com
 vmwareviewpoint.com
@@ -23929,6 +24095,7 @@ vmworld.com
 vmwsalesrewards.com
 vmwxw.com
 vn.hao123.com
+vnanchoi.ca
 vnware.net
 voa.gov
 voaafaanoromoo.com
@@ -23975,6 +24142,7 @@ voicettank.org
 voila.ac.uk
 vokevr.com
 vol.moe
+volna.top
 volvo.ca
 volvo.com
 volvo.se
@@ -24024,7 +24192,6 @@ volvogroup.com.br
 volvogroup.de
 volvogroup.fr
 volvogroup.jp
-volvogroup.kr
 volvogroup.mx
 volvogroup.nl
 volvogroup.pe
@@ -24042,6 +24209,7 @@ volvopenta.it
 volvopenta.nl
 volvopenta.se
 volvopenta.us
+volvosaatio.fi
 volvospares.com
 volvotruckcenter.be
 volvotruckcenter.dk
@@ -24055,7 +24223,6 @@ volvotruckcenter.se
 volvotruckrental.be
 volvotrucks.ae
 volvotrucks.al
-volvotrucks.am
 volvotrucks.at
 volvotrucks.az
 volvotrucks.ba
@@ -24070,6 +24237,7 @@ volvotrucks.co.il
 volvotrucks.co.mz
 volvotrucks.co.na
 volvotrucks.co.nz
+volvotrucks.co.uk
 volvotrucks.co.za
 volvotrucks.co.zm
 volvotrucks.co.zw
@@ -24077,6 +24245,7 @@ volvotrucks.com
 volvotrucks.com.ar
 volvotrucks.com.au
 volvotrucks.com.bn
+volvotrucks.com.br
 volvotrucks.com.co
 volvotrucks.com.pt
 volvotrucks.com.tr
@@ -24090,7 +24259,6 @@ volvotrucks.es
 volvotrucks.fi
 volvotrucks.fr
 volvotrucks.ge
-volvotrucks.gr
 volvotrucks.hk
 volvotrucks.hr
 volvotrucks.hu
@@ -24102,12 +24270,12 @@ volvotrucks.kg
 volvotrucks.kr
 volvotrucks.lt
 volvotrucks.lv
-volvotrucks.ma
 volvotrucks.md
 volvotrucks.mk
 volvotrucks.mn
 volvotrucks.my
 volvotrucks.net
+volvotrucks.nl
 volvotrucks.no
 volvotrucks.pe
 volvotrucks.ph
@@ -24258,12 +24426,14 @@ wahas.com
 waifulabs.com
 waikeung.org
 wailaike.net
+waildberies.ru
 wainao.me
 waisongcha.com
 wakefield.ac.uk
 wal-mart.com
 wal.co
 walc.ac.uk
+waldberies.ru
 waldberis.ru
 walderis.ru
 wales.ac.uk
@@ -24343,18 +24513,17 @@ watchinese.com
 watchingthehawks.com
 watchmygf.me
 watchmygf.net
-watchmygf.to
 watchmygirlfriend.tv
 watchout.tw
 watchteencam.com
 water-and-power.com
 waterdamagesandiego.org
 waterfox.net
+waterwisercdt.ac.uk
 wattpad.com
 wav.tv
 waveprotocol.org
 waverleyabbeycollege.ac.uk
-wawatv.net
 waybig.com
 waymo.com
 waze.com
@@ -24379,7 +24548,6 @@ wbs.ac.uk
 wbstatic.net
 wbstatic.ru
 wbtek.ru
-wbwh.ru
 wbwh.tech
 wccsj.ac.uk
 wcg.ac.uk
@@ -24388,6 +24556,7 @@ wd.com
 wdc.com
 wdf5.com
 wdfiles.com
+wea.ac.uk
 wealth.com.tw
 weareebay.com
 wearehairy.com
@@ -24396,6 +24565,7 @@ weather.com.hk
 web-instagram.net
 web.app
 web.dev
+web2project.net
 web3modal.org
 webappfieldguide.com
 webbang.net
@@ -24441,6 +24611,7 @@ webofknowledge.com
 webofscience.com
 webpa.ac.uk
 webpass.net
+webpkgcache.com
 webrtc.org
 webrush.net
 webs-tv.net
@@ -24474,11 +24645,13 @@ weiquanwang.org
 weisuo.ws
 weiyuksj.com
 weknowporn.com
+welberris.ru
 welcomix.com
 weldberies.ru
 weldberres.ru
 weldberric.ru
 welfareconditionality.ac.uk
+welib.gl
 wellberes.ru
 wellberies.ru
 wellcome.ac.uk
@@ -24536,7 +24709,6 @@ wezone.net
 wfm.com
 wforum.com
 wgtunnel.com
-wgu.ac.uk
 what-fan.net
 whatboyswant.com
 whatbrowser.org
@@ -24546,7 +24718,6 @@ whatsapp-plus.info
 whatsapp-plus.me
 whatsapp-plus.net
 whatsapp.cc
-whatsapp.com
 whatsapp.info
 whatsapp.net
 whatsapp.tv
@@ -24609,6 +24780,7 @@ wibes.com
 wibes.ru
 wicn.ac.uk
 widberri.ru
+widberris.ru
 widevine.com
 wieldberris.ru
 wifeinlove.com
@@ -24669,18 +24841,14 @@ wikiwand.com
 wikiwiki.jp
 wiktionary.org
 wilberes.ru
-wilberforce.ac.uk
 wilberies.ru
 wilberris.ru
 wilberry.ru
-wildbaries.ru
 wildbarries.ru
-wildbeeries.ru
 wildberdes.ru
 wildberiss.ru
 wildberr.ru
 wildberries.am
-wildberries.by
 wildberries.co.il
 wildberries.es
 wildberries.eu
@@ -24696,10 +24864,12 @@ wildberriess.ru
 wildberrise.ru
 wildbiries.ru
 wildbirris.ru
+wildbress.ru
 wildbries.ru
 wildbrris.ru
 wildcamporn.com
 wildeberies.ru
+wildeberris.ru
 wildfanny.com
 wildriftesports.com
 wildxxxhardcore.com
@@ -24794,7 +24964,6 @@ wmucs.ac.uk
 wn.com
 wnacg.com
 wnc.ac.uk
-wnsc.ac.uk
 wo.tc
 woeser.com
 wofl.tv
@@ -24808,7 +24977,6 @@ wolfsex-me.sbs
 wolseymanuscripts.ac.uk
 wolterskluwer.com
 wolvcoll.ac.uk
-wolverhampton.ac.uk
 womany.net
 wombo.ai
 womensnikeshox.com
@@ -24839,7 +25007,6 @@ wordpress.tv
 work2icu.org
 workandhome.ac.uk
 workerempowerment.org
-workers.dev
 workflow.is
 workflowy.com
 workplace.com
@@ -24868,7 +25035,6 @@ worldofwarships.com
 worldpopulationreview.com
 worldpornvideos.com
 worldscientific.com
-worldsecureemail.com
 worldseriesofwarzone.com
 worldsex.com
 worldvpn.net
@@ -24896,6 +25062,7 @@ wqe.ac.uk
 wqeic.ac.uk
 wrchina.org
 wrds-www.wharton.upenn.edu
+wrdtp.ac.uk
 wrekincollege.ac.uk
 wrenchead.com
 wretch.cc
@@ -24948,12 +25115,10 @@ www-cdn.icloud.com.akadns.net
 www-facebook.com
 www-paypal.info
 www-paypal.us
-www.ajsands.com
 www.antd.org
 www.cmoinc.org
 www.destinationurl.com
 www.eastturkistan.net
-www.gmiddle.com
 www.gmiddle.net
 www.idlcoyote.com
 www.lorenzetti.com.br
@@ -24992,7 +25157,6 @@ wwwwebay.com
 wwwxoom.com
 wxw.cat
 wxw.moe
-wyke.ac.uk
 wynd.network
 wyndlabs.ai
 wyqqdz.com
@@ -25058,7 +25222,6 @@ xbx.lv
 xcafe.com
 xcafe.in
 xcams.com
-xcancel.com
 xchina.co
 xcity.jp
 xclient.info
@@ -25088,6 +25251,7 @@ xgaytube.com
 xgaytube.tv
 xgirls.webcam
 xgmyd.com
+xgroovy.com
 xgsp.tv
 xh-porn.com
 xh.video
@@ -25118,7 +25282,6 @@ xiaomi.eu
 xiaomiflash.com
 xiaoou.io
 xiaoou.tv
-xiaoyaoge.xyz
 xiaxiaoqiang.net
 xicons.org
 xiezhua.com
@@ -25126,6 +25289,7 @@ xihua.es
 xin21.xyz
 xinbao.de
 xindelu.com
+xinfhw.com
 xing.com
 xingrz.me
 xinhuanet.org
@@ -25146,6 +25310,7 @@ xkeezmovies.com
 xknoop.com
 xkontakt18.com
 xkorean.cam
+xl-gaytube.com
 xlecx.org
 xlgirls.com
 xlinkz.to
@@ -25156,13 +25321,11 @@ xm.com
 xmail.ru
 xmalay.com
 xmas.ac.uk
-xmav99.com
 xmissy.nl
 xml-training-guide.com
 xmovies.com
 xmoviesforyou.com
 xn-----6kc7adj0c9esa.com
-xn----7sbaba0dc6cdn7cxcj.com
 xn----7sbabae2a0bnvtsfr4loc.com
 xn----7sbbab6bregnh7b8if5b.com
 xn----7sbbamm1bv2bh7i.com
@@ -25175,7 +25338,6 @@ xn----8sbwjbxyd.xn--p1ai
 xn----otbzjdu.xn--p1ai
 xn--11xs86f.icu
 xn--1jqvh729avzfcy2d8ummib.com
-xn--201-4g6em5t.com
 xn--2vxsp6vi4j.com
 xn--3et96bj49ahpq.com
 xn--4gq171p.com
@@ -25188,15 +25350,17 @@ xn--80a9a4b.xn--p1ai
 xn--80aaafbpzn5blfby1p.xn--p1ai
 xn--80aaeib8abrryx4k.xn--p1ai
 xn--80aafgovrgbc7am.xn--p1ai
+xn--80acbjgmges7ca.xn--p1ai
 xn--80aj3b.xn--p1ai
-xn--80aqcf7a6do.com
 xn--80arpq.xn--p1ai
+xn--80asgb.xn--p1ai
 xn--8uq428d76d.tokyo
 xn--90ab.com
 xn--90ab2c.xn--p1ai
 xn--90absjljw3g.xn--p1ai
 xn--90aefb9d.xn--p1ai
 xn--90aifd0az.shop
+xn--90aifd0azb.xn--p1acf
 xn--90wwvt03e.com
 xn--9iqy04a7fi01l.com
 xn--av-o44ep1d.com
@@ -25204,8 +25368,6 @@ xn--b1aechhj6bof8g5a.site
 xn--c1acbl2abdlkab1og.xn--p1ai
 xn--cck4d8b3009a.com
 xn--czq75pvv1aj5c.org
-xn--d1abkf4ap.fun
-xn--d1acpjx3f.xn--p1ai
 xn--d4ty0ojsqzfd.com
 xn--e1aapchhekkk.xn--p1ai
 xn--e1adjldbbpv.xn--90ais
@@ -25216,7 +25378,6 @@ xn--gogl-1nd42e.com
 xn--gtvz22d.xn--hxt814e
 xn--h1ao.site
 xn--hb4aw0g.com
-xn--hhr917d3fecva.xyz
 xn--i2ru8q2qg.com
 xn--kcrv3utim32hx9f6qe.com
 xn--mts47c3w9b1qr.net
@@ -25227,13 +25388,13 @@ xn--p8j9a0d9c9a.xn--q9jyb4c
 xn--pearsonenespaol-brb.com
 xn--pssu7ci2j23mp9ny48b.hk
 xn--pssu7ci2j23mp9ny48b.xn--j6w193g
+xn--pssu7cv61af44b.hk
 xn--pssu7cv61af44b.xn--j6w193g
 xn--q41am8x.com
 xn--qoq462m.com
 xn--r8jwklh769h2mc880dk1o431a.com
 xn--r8jwklh769hk43amcfoyl3z3a.com
 xn--sgt856gbjl.cc
-xn--sjqr38j.com
 xn--tiq30f9x7a5ym3tz.com
 xn--tkry91n.com
 xn--u2u927b.com
@@ -25304,7 +25465,6 @@ xrea.com
 xrentdvd.com
 xsava.xyz
 xscale.com
-xsela.cc
 xshaker.net
 xshr.online
 xsijishe.com
@@ -25339,7 +25499,6 @@ xvedo.net
 xvideo-jp.com
 xvideo.cc
 xvideo.com
-xvideo.org
 xvideo.run
 xvideo.vlog.br
 xvideo1.org
@@ -25394,13 +25553,14 @@ xxnxx-porn.com
 xxnxx-sex.com
 xxu.mobi
 xxuz.com
+xxvideo.mobi
 xxvideos.xxx
 xxvideoss.org
 xxx-com.cfd
-xxx-fap.com
 xxx-files.org
 xxx-porn-fuck.com
 xxx-porn-tube.com
+xxx-videos.tv
 xxx-ways.com
 xxx.com
 xxx.xxx
@@ -25412,6 +25572,7 @@ xxxaporn.com
 xxxbit.com
 xxxbolivianas.com
 xxxbule.com
+xxxbullet.com
 xxxbunker.com
 xxxcomics.org
 xxxdinotube.com
@@ -25427,10 +25588,10 @@ xxxgratisfilms.com
 xxxhd.pro
 xxxhdporn.cc
 xxxhdvideo.mobi
-xxxhentai.net
 xxxhentaipics.com
 xxxhentaipics.pro
 xxxhomefuck.com
+xxxhub123.com
 xxxhubvideos.com
 xxxifuck.com
 xxxindianporn2.com
@@ -25438,7 +25599,6 @@ xxxindiantv.com
 xxxlesbians.me
 xxxmaturepussypics.com
 xxxmatures.net
-xxxmovies.fun
 xxxmovies.pro
 xxxn.me
 xxxner.com
@@ -25447,7 +25607,7 @@ xxxnxx.me
 xxxpenguin.com
 xxxpicz.com
 xxxporn.su
-xxxporndig.com
+xxxporn123.com
 xxxpornhd.pro
 xxxpornotuber.com
 xxxpornozinho.blog.br
@@ -25480,7 +25640,6 @@ xxxvidos.vip
 xxxvidso.com
 xxxvirtualworld.com
 xxxvogue.net
-xxxwow.net
 xxxx.com.au
 xxxxvideo.uno
 xxxy.info
@@ -25493,6 +25652,7 @@ y2mate.com
 ya.cc
 ya.ru
 yabang.org
+yaddal.tv
 yadi.sk
 yadori.club
 yaeby.info
@@ -25534,7 +25694,6 @@ yahoo.co.ve
 yahoo.co.vi
 yahoo.co.za
 yahoo.com
-yahoo.com.af
 yahoo.com.ag
 yahoo.com.ai
 yahoo.com.ar
@@ -25623,7 +25782,6 @@ yahoo.ps
 yahoo.pt
 yahoo.ro
 yahoo.ru
-yahoo.rw
 yahoo.se
 yahoo.sg
 yahoo.sh
@@ -25660,6 +25818,7 @@ yamoon.club
 yande.re
 yandex-team.com
 yandex-team.ru
+yandex.aero
 yandex.asia
 yandex.az
 yandex.by
@@ -25680,11 +25839,9 @@ yandex.jobs
 yandex.kz
 yandex.lt
 yandex.lv
-yandex.market
 yandex.md
 yandex.mobi
 yandex.net
-yandex.net.ru
 yandex.org
 yandex.pl
 yandex.pro
@@ -25694,10 +25851,12 @@ yandex.taxi
 yandex.tj
 yandex.tm
 yandex.tr
+yandex.travel
 yandex.uz
 yandexadexchange.net
 yandexcom.net
 yandexdataschool.com
+yandexdataschool.ru
 yandexgo.com
 yandexlyceum.ru
 yandexwebcache.net
@@ -25731,6 +25890,7 @@ yastatic-net.ru
 yastatic.net
 yaya.cyou
 yayabay.com
+yayadizhi.xyz
 yazhouse8.com
 yb-payment.ru
 yclients.com
@@ -25771,6 +25931,7 @@ yibaochina.com
 yibei.org
 yidio.com
 yigeni.com
+yilubbs.com
 yimg.com
 yinac.xyz
 ying.com
@@ -25788,13 +25949,13 @@ ynoproject.net
 yo-star.com
 yobit.net
 yobt.com
+yobt.tv
 yogalayout.com
 yogichen.org
 yogify.com
 yolasite.com
 yomabank.com
 yomikyo.or.jp
-yomilogi.com
 yomiuri-johkai.co.jp
 yomiuri-shimbun.pressreader.com
 yomiuri-systec.co.jp
@@ -25860,7 +26021,6 @@ yourbrain.com
 yourdailypornvideos.ws
 yourdirtymind.com
 yourdoll.com
-yourflashporn.com
 yourlust.com
 yourmomlovesanal.com
 yourmomsgotbigtits.com
@@ -25874,9 +26034,11 @@ yourupskirt.com
 yourvoyeurvideos.com
 yourvserver.net
 yourwifemymeat.com
+yousendit.com
 youshare.ac.uk
 youskbe.com
 youthnetradio.org
+youthwant.com.tw
 youtooz.com
 youtrack.cloud
 youtrannytube.com
@@ -26061,7 +26223,6 @@ yshill.com
 ysleaf.com
 ysloss.com
 ysmale.com
-ysmeet.com
 ysmere.com
 ysvia.com
 ysx-mm.com
@@ -26072,7 +26233,6 @@ yuanzhengtang.org
 yugioh-card.com
 yulghun.com
 yuming.qxbbs.org
-yunchao.net
 yunlaopo.cc
 yunlaopo.com
 yunlaopo.net
@@ -26087,6 +26247,7 @@ yy55.tv
 yy7y.com
 yy8y.com
 yyfb.cyou
+yyjlymb.xyz
 yysub.net
 yzzk.com
 z-lib.fm
@@ -26206,6 +26367,7 @@ zoig.com
 zomobo.net
 zonaeuropa.com
 zononi.com
+zoo-hardcore.com
 zoo-xnxx.com
 zoofiction.com
 zoogvpn.com
@@ -26240,7 +26402,6 @@ zscaler.com
 zscaler.jp
 zscalerbeta.net
 zscalershift.com
-zsh.org
 zsrhao.com
 ztedevices.com
 zteman.net
@@ -26268,5 +26429,6 @@ zzdh77.com
 zzdh808.com
 zzdh99.com
 zzgays.com
+zzitube.com
 zzux.com
 zzycdz.com

@@ -23,17 +23,17 @@
       ],
       "subtractSources": [],
       "counts": {
-        "ads-cn": 253805,
-        "ads-global": 324358,
+        "ads-cn": 256488,
+        "ads-global": 332579,
         "mihomo-category-ads-all": 916,
-        "wuming-adguard-lite": 246284,
+        "wuming-adguard-lite": 247360,
         "wuming-hosts": 115875,
-        "monitoring-block": 150,
+        "monitoring-block": 151,
         "pcdn": 33,
         "httpdns-cn@ads": 49,
         "exclude:wuming-whitelist": 128,
         "excluded": 162,
-        "merged": 482458
+        "merged": 490107
       }
     },
     "lite-extra": {
@@ -72,15 +72,15 @@
       ],
       "subtractSources": [],
       "counts": {
-        "ads-cn": 253805,
-        "wuming-adguard-lite": 246284,
+        "ads-cn": 256488,
+        "wuming-adguard-lite": 247360,
         "wuming-hosts": 115875,
         "pcdn": 33,
         "httpdns-cn@ads": 49,
         "lite-extra": 10,
         "exclude:wuming-whitelist": 128,
         "excluded": 162,
-        "merged": 256640
+        "merged": 259453
       }
     },
     "global": {
@@ -104,16 +104,16 @@
         "httpdns-cn@ads"
       ],
       "counts": {
-        "ads-global": 324358,
+        "ads-global": 332579,
         "mihomo-category-ads-all": 916,
         "exclude:wuming-whitelist": 128,
-        "subtract:ads-cn": 253805,
-        "subtract:wuming-adguard-lite": 246284,
+        "subtract:ads-cn": 256488,
+        "subtract:wuming-adguard-lite": 247360,
         "subtract:wuming-hosts": 115875,
         "subtract:pcdn": 33,
         "subtract:httpdns-cn@ads": 49,
-        "excluded": 256794,
-        "merged": 225814
+        "excluded": 259607,
+        "merged": 230650
       }
     }
   },
@@ -431,17 +431,17 @@
     "global": "global.mrs subtracts the base China/PCDN sources shared with lite."
   },
   "domainCounts": {
-    "ads-cn": 253805,
-    "ads-global": 324358,
+    "ads-cn": 256488,
+    "ads-global": 332579,
     "mihomo-category-ads-all": 916,
-    "wuming-adguard-lite": 246284,
+    "wuming-adguard-lite": 247360,
     "wuming-hosts": 115875,
-    "monitoring-block": 150,
+    "monitoring-block": 151,
     "pcdn": 33,
     "httpdns-cn@ads": 49,
     "exclude:wuming-whitelist": 128,
     "excluded": 162,
-    "merged": 482458
+    "merged": 490107
   },
   "ipCounts": {
     "monitoring-block-ip": 2,
